@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "geometries": [
+    {
+      "schema_version": "1.0",
+      "id": "disk20x10",
+      "version": "1.0.0",
+      "name": "20 mm diameter × 10 mm depth disk",
+      "shape": "closed_cylinder",
+      "internal_radius_m": 0.01,
+      "internal_depth_m": 0.01,
+      "axis_unit_lab": [
+        0,
+        0,
+        1
+      ],
+      "gravity_vector_lab_m_s2": [
+        0,
+        -9.81,
+        0
+      ],
+      "fully_filled": true,
+      "interior_features_note": "Ideal smooth cylinder with flush endcaps.",
+      "dimensions_source": "Nominal project dimensions; physical tolerance not measured here.",
+      "evidence_note": "Existing 10 RPM native CFD anchor; experimental agreement untested."
+    },
+    {
+      "schema_version": "1.0",
+      "id": "tube30x100",
+      "version": "1.0.0",
+      "name": "30 mm ID × 100 mm internal length tube",
+      "shape": "closed_cylinder",
+      "internal_radius_m": 0.015,
+      "internal_depth_m": 0.1,
+      "axis_unit_lab": [
+        0,
+        0,
+        1
+      ],
+      "gravity_vector_lab_m_s2": [
+        0,
+        -9.81,
+        0
+      ],
+      "fully_filled": true,
+      "interior_features_note": "Ideal smooth cylinder with flush endcaps.",
+      "dimensions_source": "Nominal project dimensions; physical tolerance not measured here.",
+      "evidence_note": "Existing 10 RPM native CFD anchor; experimental agreement untested."
+    },
+    {
+      "schema_version": "1.0",
+      "id": "tube20x100",
+      "version": "1.0.0",
+      "name": "20 mm ID × 100 mm internal length tube",
+      "shape": "closed_cylinder",
+      "internal_radius_m": 0.01,
+      "internal_depth_m": 0.1,
+      "axis_unit_lab": [
+        0,
+        0,
+        1
+      ],
+      "gravity_vector_lab_m_s2": [
+        0,
+        -9.81,
+        0
+      ],
+      "fully_filled": true,
+      "interior_features_note": "Ideal smooth cylinder with flush endcaps.",
+      "dimensions_source": "Nominal project dimensions; physical tolerance not measured here.",
+      "evidence_note": "Analytical geometry only; no native CFD anchor."
+    }
+  ]
+}

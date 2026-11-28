@@ -1,0 +1,113 @@
+SPINPOD PASSIVE-SPHERE LOOKUP - 2026-11-22
+
+PURPOSE AND EVIDENCE LEVEL
+This is a new analytical lookup and a separate set of inexpensive particle transport simulations through a prescribed ideal rigid carrier. It is not a new ANSYS/Fluent run and has not been experimentally validated. All prior native solutions remain unchanged.
+
+The main input is particle diameter (micrometres), particle density (kg/m3 or ratio to water), and a requested deterministic particle-surface stress (mPa). Geometry, reference radius and fluid properties are explicit controls, not hidden constants. The output is a candidate RPM plus reachability, applicability and migration checks. No motor commands are issued.
+
+WHAT THE PRIMARY METRIC MEANS
+The metric is RMS tangential traction over the entire surface of a passive no-slip sphere and over one full rotation phase, evaluated at a FIXED representative radius r0 = 0.8R. This is a local estimate. It is not bulk fluid strain, surface maximum, force divided by area, or a long-time stress measured along a migrating trajectory. It is not a force-free swimmer model.
+
+An ideal rigidly rotating carrier has zero ambient deformation but a density-mismatched particle slips relative to it. That deterministic slip creates a local disturbance flow and surface stress. Heavy spheres have an outward centrifugal component and light spheres an inward one. Higher RPM can increase this component. The sign and existence of centrifugal migration are retained; their magnitude, timescale and model validity must also be evaluated.
+
+DEFAULTS
+Water density 998.2 kg/m3; viscosity 0.001 Pa s; temperature 293.15 K; gravity 9.81 m/s2.
+Horizontal rotation axis z; lab gravity -y; fully filled closed ideal cylinders.
+Disk radius 0.010 m, depth 0.010 m; tube radius 0.015 m, depth 0.100 m.
+Evaluation radius fraction 0.8. Exposure duration 300 s. Both are already spun up in the ideal-carrier simulations; there is no startup ramp in those particle simulations.
+Sizes 2, 5, 10, 20, 50, 100, 200, 500, 1000 micrometres.
+Density ratios 0.92, 0.98, 1.00, 1.02, 1.08, 1.20.
+RPM 1 through 20 in integer steps, then 30, 50, 100, 200, 500, 1000 as extrapolation screens.
+2,808 forward rows and 1,512 inverse-grid rows.
+
+DERIVATION (SI UNITS)
+d = particle diameter; DeltaRho = rho_p - rho_f; Omega = 2*pi*RPM/60.
+B = DeltaRho*d^2/(18*mu).
+For low particle Reynolds number and sufficiently fast particle relaxation:
+w = B*(g_vector - material_acceleration_of_undisturbed_fluid).
+In ideal rigid rotation the carrier acceleration is -Omega^2*r*e_r, so:
+w = B*(g_vector + Omega^2*r*e_r).
+
+For Stokes flow past an isolated sphere, tangential traction magnitude at polar angle theta relative to the slip is:
+tau_t(theta) = 3*mu*abs(w)/d * sin(theta).
+Since the sphere-area mean of sin(theta)^2 is 2/3:
+tau_surface_area_RMS = sqrt(6)*mu*abs(w)/d.
+
+Let K = sqrt(6)*abs(DeltaRho)*d/18.
+With transverse gravity, the gravity-centrifugal cross term averages to zero over a complete rotation at fixed r0:
+tau_surface_area_and_cycle_RMS = K*sqrt(g^2 + Omega^4*r0^2).
+tau_gravity_floor = K*g.
+The minimum and maximum instantaneous sphere-area RMS over phase are K*abs(g-Omega^2*r0) and K*(g+Omega^2*r0), respectively.
+These extrema are NOT the primary target.
+
+INVERSE
+For DeltaRho != 0 and target > gravity_floor:
+RPM = 60/(2*pi) * sqrt(g/r0) * ((target/gravity_floor)^2 - 1)^(1/4).
+A numerically better equivalent replaces (q^2-1) with (q-1)*(q+1).
+The target and gravity floor must have the same stress units.
+A target below the gravity floor is unreachable in this passive local model.
+At the gravity floor the exact solution is the zero-RPM limit; in 1-20 RPM the increase may be too small to distinguish at displayed precision.
+At exact density matching, this deterministic translation-slip model gives zero for all RPM. A zero target is nonunique and a positive target is unreachable within this mechanism. Brownian motion is retained separately, not treated as a deterministic shear-rate input.
+A candidate is NOT an operating recommendation until validity and migration checks are inspected. Candidates outside 1-20 RPM are exploratory; above 1000 RPM they are outside even this saved screen. The high-speed startup and real apparatus response have not been verified.
+
+EXCEL-COMPATIBLE FORMULAS
+These use ordinary cell references/named ranges and no Python/XLOOKUP dependency. Named variables below are illustrative; workbook author should substitute actual cells.
+Diameter_m = Diameter_um*1E-6
+DensityDelta = ParticleDensity-FluidDensity
+Omega = 2*PI()*RPM/60
+r0 = Radius_m*RadiusFraction
+B = DensityDelta*Diameter_m^2/(18*Viscosity)
+K = SQRT(6)*ABS(DensityDelta)*Diameter_m/18
+Floor_mPa = 1000*K*Gravity
+Forward_mPa = 1000*K*SQRT(Gravity^2+Omega^4*r0^2)
+CandidateRPM = 60/(2*PI())*SQRT(Gravity/r0)*((Target_mPa/Floor_mPa-1)*(Target_mPa/Floor_mPa+1))^0.25
+Guard CandidateRPM using IF for invalid inputs, zero density mismatch, target below floor and exact floor. Do not compute a fourth root of a negative quantity or return a spurious zero for an unreachable target.
+SlipPeak_m_s = ABS(B)*(Gravity+Omega^2*r0)
+SlipRe = FluidDensity*Diameter_m*SlipPeak_m_s/Viscosity
+Relaxation_s = (ParticleDensity+0.5*FluidDensity)*Diameter_m^2/(18*Viscosity)
+RotationSt = Omega*Relaxation_s
+ParticleRotationRe = FluidDensity*Omega*Diameter_m^2/Viscosity
+BrownianD_um2_s = 1.380649E-23*Temperature_K/(3*PI()*Viscosity*Diameter_m)*1E12
+Brownian3DRMS_um = SQRT(6*BrownianD_um2_s*Duration_s)
+CentrifugalRate_per_s = B*Omega^2
+RadiusFractionAfter = RadiusFraction*EXP(CentrifugalRate_per_s*Duration_s)
+HeavyTimeToWall_s = LN((Radius_m-Diameter_m/2)/r0)/CentrifugalRate_per_s
+LightTimeToHalfRadius_s = LN(0.5)/CentrifugalRate_per_s
+TimeTo10pctRadiusChange_s = IF(B>0,LN(1.1),LN(0.9))/CentrifugalRate_per_s
+GravityPeriodicExcursion_um = 2*ABS(B)*Gravity/Omega*1E6
+The exponential radius/time formulas are centrifugal-only unbounded benchmarks. They omit the rotating gravity term, Brownian motion, wall interactions and finite-size corrections. Never continue the heavy radius prediction through a wall as though it were a physical location. For neutral particles return a clear nonapplicable status instead of dividing by zero. For RPM=0, use the still-fluid settling reference rather than the periodic-gravity excursion formula.
+
+DECLARED SCREEN POLICY
+Local applicability indicators: peak slip Re <= 0.1; Omega*effective_relaxation <= 0.01; particle rotation Re = rho_f*Omega*d^2/mu <= 0.1; d/R <= 0.01; d/depth <= 0.01; particle radius/initial clear wall gap <= 0.1. The particle rotation Reynolds number checks viscous diffusion across the particle against the carrier rotation timescale.
+For treating the fixed-radius target as representative of a 300 s interval, additionally require centrifugal-only radius change < 10%, and the gravity-only periodic excursion scale < 0.1R.
+These are conservative screening choices, NOT certified error limits or physical validation. Record the numerical values even if a boolean is shown. Passing does not establish adequate hydrodynamic wall separation or the validity of omitted history/lift terms in every transient.
+There is a further fluid rotation Reynolds number rho_f*Omega*R^2/mu. No universal transition threshold is claimed for a sealed rotating cylinder from this number alone. Native 10 RPM data do not validate 1000 RPM startup.
+
+TRAJECTORY SIMULATIONS
+The rotating-frame transverse coordinate q = x + i*y obeys the terminal-slip linear stochastic equation:
+dq = [lambda*q - i*B*g*exp(-i*Omega*t)]dt + sqrt(2D)*(dWx+i*dWy), lambda=B*Omega^2.
+The axial coordinate obeys dz=sqrt(2D)*dWz. D=kBT/(3*pi*mu*d).
+The unconstrained transition is evaluated exactly, including the rotating gravity integral and the lambda-dependent Gaussian covariance. This removes deterministic time-integration error for this specified linear model. It does not remove model approximation or finite wall-monitor sampling error.
+Each case starts with 128 equally spaced phases on r=0.8R, z=0, with independent thermal noise. Every size at density ratios .92, 1 and 1.08 is tested at 1, 10 and 20 RPM for both geometries. Sizes 2, 20, 100, 200, 500 and 1000 micrometres at .92 and 1.08 are additionally tested at 100, 300, 500 and 1000 RPM. Total 258 cases, 33,024 initial particles. This does not change physical particle loading in any Fluent case.
+Contact means the particle centre reaches R-d/2 or +/- (depth/2-d/2) at a sampled time. A path stops at its last interior sample; no post-contact flow, adhesion or rebound is invented. Contact times are upper sampled bounds and between-sample contacts can be missed. Brownian first-passage convergence has not been established. The high-RPM and large-size invalid rows are formally integrated extrapolations, clearly flagged, not certified predictions.
+The recorded exposure is a left-endpoint time sum of instantaneous sphere-area RMS stress, stopped at contact. It differs from the fixed-radius cycle RMS target; its time quadrature is not a separate validated biological dose.
+
+INTERPRETATION FOR THE REQUESTED TOOL
+At small density-mismatched sizes in 1-20 RPM, the cycle-RMS surface stress is almost the gravity floor. Increasing RPM enough to significantly alter this stress may also create unacceptable migration; the inverse must display both together. At larger sizes, deterministic migration grows as d^2, Brownian diffusion falls as 1/d, and particle inertia, finite Re, confinement and wall contact can invalidate this simple inverse. This is exactly why a numerically available RPM is not automatically physically useful.
+The two named geometries have different radii as well as depths. The local ideal rigid-carrier law contains radius but no depth; it cannot establish that thickness has no effect on transient or imperfect real flow. The companion matched-radius thickness model addresses that distinct question.
+Motility, particle shape, resolved disturbance flow, two-way loading, bubbles, roughness, bulged caps, rotation jitter and vessel translation are excluded from this baseline. Their analytical extensions must be kept separate from this calibration-free sphere lookup.
+
+VERIFICATION
+verification.json reports independent phase/sphere-area quadrature, inverse round trips and reachability, monotonic forward rows, lab-frame RK4 versus exact rotating-frame propagation, deterministic semigroup consistency, and a 100,000-particle free-space 3D Brownian MSD control with sampling standard error.
+trajectory_verification.json documents the solved case counts and limited deterministic wall-monitor refinement. It is not a full native CFD convergence study.
+
+SOURCES
+Mortensen, Creeping flow past a sphere: https://mikaem.github.io/MEK4300/content/chapter3/stokes.html#creeping-flow-past-a-sphere
+IUPAC Stokes-Einstein equation: https://goldbook.iupac.org/terms/view/12260
+Maxey and Riley (1983): https://doi.org/10.1063/1.864230
+Feng and Michaelides (2023), Governing equations for an isolated spherical particle: https://www.cambridge.org/core/books/abs/fluid-dynamics-of-particles-drops-and-bubbles/governing-equations-for-an-isolated-spherical-particle/F022B298596945EE9B9386BF4CAAD037
+
+MATCHED-NOISE CONTROLS AND FIGURES
+matched_noise_controls.csv adds 18 density comparisons: two geometries, diameters 2/20/100 micrometres, and density ratios .92/1/1.08 at 20 RPM through 300 s. The 8,192 initial phases match across densities. The terminal-time correlated Gaussian increments use the exact covariance of the SAME Wiener process under each density-dependent linear drift; these are common-driver endpoint comparisons, not independent physical populations or a new native DPM test. The full 258-case trajectory sweep uses independent density-group thermal streams and is not relabeled as common-noise. matched_noise_verification.json verifies the covariance against an independent midpoint quadrature and checks matrix factorization. It does not establish Brownian wall first-passage convergence.
+
+figure_selected_rows.csv selects 100 forward/survival rows for the workbook. The size_retention_screen and inverse_rpm_surface SVG/PNG figures were generated from actual model output and visually checked. Text remains editable in SVG; the dense surface color field is rasterized inside SVG. Hatching and captions explicitly identify extrapolated or migration-limited regions.

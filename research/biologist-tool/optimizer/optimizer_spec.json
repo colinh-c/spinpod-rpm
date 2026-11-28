@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "model_version": "spinpod-bounded-1.0.0",
+  "source_engine": "bounded_optimizer.py",
+  "assumptions": [
+    "Horizontal rotation axis; gravity transverse to that axis.",
+    "Already-spun-up ideal rigid carrier. No startup prediction or PIV calibration.",
+    "Isolated passive sphere, terminal Stokes slip, one-way coupling.",
+    "Metrics are different quantities and cannot be combined into a universal microgravity score.",
+    "All analytical candidates await experimental validation."
+  ],
+  "grid": {
+    "minimum_rpm_default": 1,
+    "maximum_rpm_default": 20,
+    "step_rpm_default": 1,
+    "maximum_points": 201,
+    "endpoints": "Always include both bounds; final interval may be shorter than selected step.",
+    "search": "Minimize over admissible sampled RPMs only. No interpolation across invalid samples.",
+    "invalid_grid": "Reject more than 201 points; do not silently coarsen."
+  },
+  "metrics": {
+    "particle_surface_rms_mPa": {
+      "label": "Particle-surface stress",
+      "unit": "mPa",
+      "meaning": "RMS tangential traction over sphere area and uniform rotation phase at a fixed reference radius. The zero-RPM limit is still-fluid gravity-slip traction.",
+      "admissibility": "local_particle_screen AND deterministic_clearance_screen AND fixed_radius_screen",
+      "equivalence_note": "Report the actual span across the RPM range and whether that span is less than the user's target tolerance. This is practical insensitivity, not an exact tie."
+    },
+    "deterministic_drift_bound_um": {
+      "label": "Deterministic drift bound",
+      "unit": "um",
+      "meaning": "Conservative maximum-over-time bound on transverse particle displacement from its initial position in pod coordinates, over the selected duration; unconfined model before wall interactions.",
+      "admissibility": "local_particle_screen AND deterministic_clearance_screen",
+      "exclusions": "Brownian motion, motility, wall interactions, fluid imperfections. Not retention probability, measured displacement or effective gravity."
+    },
+    "centrifugal_acceleration_g": {
+      "label": "Centrifugal acceleration",
+      "unit": "g relative to specified positive gravity magnitude",
+      "meaning": "Centrifugal acceleration at reference radius, divided by input gravity. Does not claim simulated microgravity quality.",
+      "admissibility": "Valid inputs only; this geometric forcing measure does not depend on particle-model validity."
+    }
+  },
+  "symbols": {
+    "d": "particle diameter in metres",
+    "rhoP": "particle density, kg/m3",
+    "rhoF": "fluid density, kg/m3",
+    "mu": "dynamic viscosity, Pa s",
+    "R": "pod radius, m",
+    "H": "fluid axial depth, m",
+    "r0": "R times initial radius fraction",
+    "T": "observation duration, s",
+    "Temp": "absolute temperature, K",
+    "g": "positive gravity magnitude, m/s2",
+    "w": "angular speed, rad/s",
+    "B": "density-slip coefficient, s",
+    "lambda": "centrifugal growth rate, 1/s"
+  },
+  "excel_row_formulas_symbolic": {
+    "d": "=Diameter_um*1E-6",
+    "r0": "=R*RadiusFraction",
+    "w": "=RPM*2*PI()/60",
+    "B": "=(rhoP-rhoF)*d^2/(18*mu)",
+    "k": "=SQRT(6)*ABS(rhoP-rhoF)*d/18",
+    "lambda": "=B*w^2",
+    "x": "=lambda*T",
+    "numeric_range_ok": "=ABS(x)<=50",
+    "E": "=IF(numeric_range_ok,EXP(MAX(x,0)),\"n.a.\")",
+    "C_m": "=IF(numeric_range_ok,r0*ABS(EXP(x)-1),\"n.a.\")",
+    "G_m": "=IF(numeric_range_ok,IF(w=0,ABS(B)*g*T,ABS(B)*g*MIN(T*E,(E+1)/SQRT(lambda^2+w^2))),\"n.a.\")",
+    "drift_um": "=IF(numeric_range_ok,(C_m+G_m)*1E6,\"n.a.\")",
+    "drift_fraction_R": "=IF(numeric_range_ok,(C_m+G_m)/R,\"n.a.\")",
+    "surface_rms_mPa": "=1000*k*SQRT(g^2+w^4*r0^2)",
+    "instant_surface_area_rms_min_mPa": "=1000*k*ABS(g-w^2*r0)",
+    "instant_surface_area_rms_max_mPa": "=1000*k*(g+w^2*r0)",
+    "centrifugal_g": "=w^2*r0/g",
+    "tau_eff": "=(rhoP+0.5*rhoF)*d^2/(18*mu)",
+    "in_pod_slip_Re": "=rhoF*ABS(B)*(g+w^2*(R-d/2))*d/mu",
+    "particle_rotation_Re": "=rhoF*w*d^2/mu",
+    "rotation_St": "=w*tau_eff",
+    "initial_gap_m": "=R-r0-d/2",
+    "remaining_gap_m": "=IF(numeric_range_ok,initial_gap_m-C_m-G_m,\"n.a.\")",
+    "local_particle_screen": "=AND(in_pod_slip_Re<=0.1,particle_rotation_Re<=0.1,rotation_St<=0.01,d/R<=0.01,d/H<=0.01,initial_gap_m>0,(d/2)/initial_gap_m<=0.1)",
+    "deterministic_clearance_screen": "=IF(numeric_range_ok,IF(remaining_gap_m>0,(d/2)/remaining_gap_m<=0.1,FALSE),FALSE)",
+    "fixed_radius_screen": "=IF(numeric_range_ok,AND(C_m<=0.1*r0,G_m<=0.1*R),FALSE)",
+    "Brownian_3D_RMS_um": "=SQRT(6*1.380649E-23*Temp*T/(3*PI()*mu*d))*1E6"
+  },
+  "outputs": [
+    "RPM minimizing selected metric among admissible samples",
+    "RPM closest to requested target among admissible samples",
+    "Metric value at each RPM answer, target error and user-tolerance result",
+    "Minimum and maximum achievable sampled metric among admissible samples",
+    "Sample count, eligible count and excluded count",
+    "Exact numerical tie count/range and lowest-RPM representative",
+    "Metric span across the range, plus practical-insensitivity note using target tolerance",
+    "Separate formal-only unfiltered optimum when no admissible candidate exists; never replace the primary answer with it"
+  ],
+  "tie_test": "ABS(a-b)<=1E-12*MAX(ABS(a),ABS(b),1E-15)",
+  "closest_tie_test": "For an in-range target, ABS(ABS(value-target)-best_error)<=1E-12*MAX(ABS(value),ABS(target),1E-15). For a target below/above the range, use the minimum/maximum-value tie set directly so extreme targets cannot destroy endpoint selection by subtraction cancellation.",
+  "tie_rule": "Lowest RPM among numerically tied sampled values, while displaying full tie count and range.",
+  "empty_behavior": "Primary answers and achievable range are unavailable when no admissible sample exists. Explanatory failure flags remain visible.",
+  "target_behavior": "Targets below/above the eligible metric range return its closest sampled endpoint/value with an explicit out-of-range message. A target inside the range can still miss the chosen tolerance because the grid is discrete or admissibility has gaps.",
+  "neutral_behavior": "Density-matched particles have zero deterministic surface traction and drift at every RPM. Report all RPMs tied; do not imply the lowest-RPM representative is a unique optimum. Brownian motion remains nonzero."
+}

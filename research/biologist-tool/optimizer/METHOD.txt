@@ -1,0 +1,128 @@
+BOUNDED SPINPOD DECISION MODEL
+Prepared 24 November 2026
+
+Purpose
+The tool chooses among an explicit, bounded set of sampled rotation rates.
+It returns (1) the RPM minimizing the selected quantity and (2) the RPM whose
+predicted value is closest to a requested target. It also exposes the minimum
+and maximum available values, target error, exact ties, and model exclusions.
+It does not claim that one rotation rate optimizes all biological goals.
+
+The original passive-sphere derivation is retained in
+../../particle_model/MODEL_AND_EXCEL_FORMULAS.txt. This version adds a bounded
+decision layer and a finite-duration deterministic displacement bound. No new
+CFD, PIV calibration or hardware control occurs in this module.
+
+Three analytical quantities
+1. Particle-surface tangential traction, RMS over sphere area and a uniform
+   rotation phase, at a frozen reference radius r0. Units mPa.
+2. A conservative bound on deterministic transverse displacement relative to
+   the particle's initial position in pod coordinates, over a selected horizon.
+   Units micrometres. This is NOT a measured trajectory, particle-retention
+   fraction, Brownian maximum, or simulated-microgravity score.
+3. Centrifugal acceleration at r0 divided by the specified positive gravity
+   magnitude. This is a forcing indicator; it is NOT the local net acceleration
+   or a biological effective-gravity prediction.
+
+The liquid is fully filled and already in ideal rigid rotation. The rotation
+axis is horizontal, gravity is transverse, and the particle is an isolated
+passive sphere in the terminal-Stokes-slip limit. Startup, imperfections,
+motility, wall forces, non-Newtonian properties and particle feedback are not
+included. Brownian free-space 3D RMS displacement is reported separately.
+
+Deterministic bound derivation
+Let q=x+iy be transverse position in pod coordinates, initial |q0|=r0,
+Omega=2*pi*RPM/60, B=(rho_p-rho_f)*d^2/(18*mu), and lambda=B*Omega^2.
+The terminal deterministic equation is
+
+  dq/dt = lambda*q - i*B*g*exp(-i*Omega*t).
+
+For Omega>0, its exact unconfined solution is
+
+  q(t)=exp(lambda*t)*q0
+       - i*B*g*(exp(lambda*t)-exp(-i*Omega*t))/(lambda+i*Omega).
+
+For 0<=t<=T, write E=exp(max(lambda*T,0)). The centrifugal contribution to
+|q(t)-q0| is bounded by
+
+  C=r0*|exp(lambda*T)-1|.
+
+The gravity contribution is bounded both by the magnitude of the integral and
+by the magnitude of its analytic numerator:
+
+  G <= |B|*g*T*E,
+  G <= |B|*g*(E+1)/sqrt(lambda^2+Omega^2).
+
+Use the smaller of these two bounds, and define drift_bound=C+G. At Omega=0,
+lambda=0 and the exact still-fluid value is |B|*g*T, so there is no division
+by zero or spurious infinite low-RPM penalty.
+
+The bound is conservative and includes the amplification of gravity-driven
+displacement by outward centrifugal growth. It does not assume that the
+centrifugal and gravity maxima occur at the same instant. Consequently it may
+overestimate actual motion. It is not a probability of crossing a wall.
+
+For small lambda*T and sufficiently many rotations, it reduces approximately
+to r0*|B|*Omega^2*T + 2*|B|*g/Omega. One term rises with RPM while the other
+falls, which explains an interior minimum of the bound. For the nominal
+2 um, 1.08 x water sphere in the disk over 300 s, the sampled 1–20 RPM optimum
+is 15 RPM. This is an optimum of the stated bound, not a validated optimum
+for a living culture. Nearly neutral particles can have little deterministic
+drift at every rate, leaving Brownian motion, motility and real-flow errors
+more important than this objective.
+
+Admissibility policy
+The screening criteria are conservative declared choices, not measured error
+bounds or universal transition thresholds. Maximum in-pod slip Reynolds
+number uses the outer accessible particle-center radius R-d/2 rather than r0,
+so the check does not depend on assuming that the particle remains at r0.
+
+Local particle conditions:
+  in-pod slip Re <= 0.1;
+  rho_f*Omega*d^2/mu <= 0.1;
+  Omega*(rho_p+0.5*rho_f)*d^2/(18*mu) <= 0.01;
+  d/R <= 0.01 and d/H <= 0.01;
+  particle radius / initial clear radial gap <= 0.1.
+
+For a usable deterministic transport candidate, require the displacement bound
+to leave a positive radial gap and particle radius / remaining gap <= 0.1.
+This does not guarantee clearance under Brownian motion; the latter is
+unbounded and must be assessed probabilistically if wall risk matters.
+For the fixed-radius traction metric, additionally require C<=0.1*r0 and
+G<=0.1*R. These are consistency screens for using a local frozen-radius metric.
+The centrifugal-acceleration metric remains available independently of the
+particle approximations because it is a geometric forcing calculation.
+
+Never hide an empty admissible set. Return no_admissible_candidate with no
+primary RPM answer. A separate formal-only result can explain the failure,
+but must not be displayed as the recommended setting.
+
+Grid, ties and target handling
+Include both RPM bounds. The final interval may be shorter than the requested
+step. Reject grids exceeding 201 points instead of silently coarsening them.
+The primary min/max range is over admissible sampled rates. The complete
+formal range is secondary and explicitly includes excluded model predictions.
+Use the lowest RPM as the representative of a numerical tie, retain every
+tied RPM and show tie count/range. The tie scale is 1e-12 relative with a
+1e-15 value scale floor; it is unrelated to biological or experimental accuracy.
+Practical equivalence uses the user's target tolerance and is reported
+separately from exact numerical ties.
+For targets outside the eligible range, select the metric-minimum/maximum tie
+set directly, avoiding loss of endpoint selection when subtracting huge target
+values. Inside the range, minimize absolute target error; the discrete grid
+may still miss the tolerance. No interpolation is applied across invalid rows.
+
+Verification
+verify_optimizer.py creates verification.json and 19 complete Excel fixtures.
+It checks 27 selection/physics/input cases, including 54,432 time/phase samples
+of the exact deterministic solution against the derived bound. This checks
+implementation and algebra, not the biological value of the objective or
+agreement with PIV. Initial sources are the documented Stokes-sphere and
+Stokes–Einstein references in the existing particle model.
+
+App interface
+Run: python bounded_optimizer.py --input settings.json --output result.json
+Omitted settings use Inputs defaults. JSON output includes model_version,
+source inputs, metric definition, rows, formal/eligible result sets, scope,
+and all tie/admissibility information. Store that evidence alongside profiles;
+future measured PIV metrics must retain their own definition and provenance.

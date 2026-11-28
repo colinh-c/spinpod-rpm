@@ -1,0 +1,1513 @@
+﻿geometry,diameter_um,density_ratio,target_surface_area_cycle_rms_mPa,candidate_rpm,status,local_screen_criteria_pass,fixed_radius_300s_screen_pass,peak_slip_Re,rotation_St_eff,flags
+disk,2,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,0.92,0.25,261.65568477043763,candidate_outside_1_to_20_RPM,True,True,5.603349394509097e-07,8.630822574731173e-06,outside_initial_1_to_20_RPM_screen
+disk,2,0.92,0.5,487.0249129261828,candidate_outside_1_to_20_RPM,True,True,1.0847570796819041e-06,1.606472114919895e-05,outside_initial_1_to_20_RPM_screen
+disk,2,0.92,1,715.8214488961814,candidate_outside_1_to_20_RPM,True,True,1.940118043990569e-06,2.3611670910304476e-05,outside_initial_1_to_20_RPM_screen
+disk,2,0.92,2,1021.2453134719173,candidate_outside_1_to_20_RPM,True,True,3.5890749327440975e-06,3.368620526469709e-05,outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,0.92,5,1618.6145915089496,candidate_outside_1_to_20_RPM,True,False,8.490400896868567e-06,5.339068160678875e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,0.92,10,2289.8481681859603,candidate_outside_1_to_20_RPM,True,False,1.664437774435781e-05,7.55316028391488e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,0.92,20,3238.6104465581475,candidate_outside_1_to_20_RPM,True,False,3.294676836764139e-05,0.00010682692477114613,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,0.92,50,5120.8149522606245,candidate_outside_1_to_20_RPM,True,False,8.184949314970241e-05,0.0001689122303219509,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,0.92,100,7241.95064698607,candidate_outside_1_to_20_RPM,True,False,0.00016335255236347887,0.00023887878141816023,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,0.98,0.1,421.3047438290532,candidate_outside_1_to_20_RPM,True,True,2.248048640907694e-07,1.4484107330274909e-05,outside_initial_1_to_20_RPM_screen
+disk,2,0.98,0.2,635.9185837691751,candidate_outside_1_to_20_RPM,True,True,4.011056685442274e-07,2.1862352977365112e-05,outside_initial_1_to_20_RPM_screen
+disk,2,0.98,0.25,715.8214488961811,candidate_outside_1_to_20_RPM,True,True,4.850295109976425e-07,2.460934714595113e-05,outside_initial_1_to_20_RPM_screen
+disk,2,0.98,0.5,1021.2453134719166,candidate_outside_1_to_20_RPM,True,True,8.972687331860245e-07,3.510956605052934e-05,outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,0.98,1,1447.3618906196646,candidate_outside_1_to_20_RPM,True,True,1.7146228481648243e-06,4.9759100215569834e-05,outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,0.98,2,2047.9714644616886,candidate_outside_1_to_20_RPM,True,True,3.3458358844864662e-06,7.040755874479147e-05,outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,0.98,5,3238.610446558145,candidate_outside_1_to_20_RPM,True,False,8.236692091910346e-06,0.00011134073849387054,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,0.98,10,4580.184421260747,candidate_outside_1_to_20_RPM,True,False,1.6387192538384745e-05,0.00015746293798417685,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,0.98,20,6477.393433738267,candidate_outside_1_to_20_RPM,True,False,3.268784606353485e-05,0.00022268740879108326,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,0.98,50,10241.673552569262,candidate_outside_1_to_20_RPM,True,False,8.158952875789254e-05,0.0003521002342125099,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,0.98,100,14483.916725803645,candidate_outside_1_to_20_RPM,True,False,0.0001630922406225236,0.0004979450326446503,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+disk,2,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,2,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,2,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,2,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,2,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,2,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,2,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,2,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,2,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,2,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,2,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,2,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,2,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,2,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,1.02,0.1,421.3047438290532,candidate_outside_1_to_20_RPM,True,True,2.248048640907694e-07,1.4875569690552613e-05,outside_initial_1_to_20_RPM_screen
+disk,2,1.02,0.2,635.9185837691751,candidate_outside_1_to_20_RPM,True,True,4.011056685442274e-07,2.245322738215877e-05,outside_initial_1_to_20_RPM_screen
+disk,2,1.02,0.25,715.8214488961811,candidate_outside_1_to_20_RPM,True,True,4.850295109976425e-07,2.5274464636382245e-05,outside_initial_1_to_20_RPM_screen
+disk,2,1.02,0.5,1021.2453134719166,candidate_outside_1_to_20_RPM,True,True,8.972687331860245e-07,3.605847324108419e-05,outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.02,1,1447.3618906196646,candidate_outside_1_to_20_RPM,True,True,1.7146228481648243e-06,5.1103940761936595e-05,outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.02,2,2047.9714644616886,candidate_outside_1_to_20_RPM,True,True,3.3458358844864662e-06,7.231046573789396e-05,outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.02,5,3238.610446558145,candidate_outside_1_to_20_RPM,True,False,8.236692091910346e-06,0.00011434994764235356,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.02,10,4580.184421260747,candidate_outside_1_to_20_RPM,True,False,1.6387192538384745e-05,0.00016171869306483034,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.02,20,6477.393433738267,candidate_outside_1_to_20_RPM,True,False,3.268784606353485e-05,0.00022870598740705854,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.02,50,10241.673552569262,candidate_outside_1_to_20_RPM,True,False,8.158952875789254e-05,0.000361616456758794,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.02,100,14483.916725803645,candidate_outside_1_to_20_RPM,True,False,0.0001630922406225236,0.0005114030064999113,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,1.08,0.25,261.65568477043706,candidate_outside_1_to_20_RPM,True,True,5.603349394509096e-07,9.60330962540509e-06,outside_initial_1_to_20_RPM_screen
+disk,2,1.08,0.5,487.0249129261824,candidate_outside_1_to_20_RPM,True,True,1.0847570796819045e-06,1.7874830574460793e-05,outside_initial_1_to_20_RPM_screen
+disk,2,1.08,1,715.8214488961811,candidate_outside_1_to_20_RPM,True,True,1.94011804399057e-06,2.627214087202891e-05,outside_initial_1_to_20_RPM_screen
+disk,2,1.08,2,1021.2453134719166,candidate_outside_1_to_20_RPM,True,True,3.589074932744098e-06,3.748183402691646e-05,outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.08,5,1618.6145915089485,candidate_outside_1_to_20_RPM,True,False,8.490400896868569e-06,5.9406533055440974e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.08,10,2289.848168185959,candidate_outside_1_to_20_RPM,True,False,1.6644377744357812e-05,8.404220597595428e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.08,20,3238.610446558145,candidate_outside_1_to_20_RPM,True,False,3.294676836764138e-05,0.00011886376136507803,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.08,50,5120.814952260622,candidate_outside_1_to_20_RPM,True,False,8.184949314970241e-05,0.00018794459430188893,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.08,100,7241.950646986064,candidate_outside_1_to_20_RPM,True,False,0.00016335255236347884,0.0002657947004511922,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,2,1.2,1,421.3047438290535,candidate_outside_1_to_20_RPM,True,True,2.2480486409076942e-06,1.6637150311802274e-05,outside_initial_1_to_20_RPM_screen
+disk,2,1.2,2,635.9185837691755,candidate_outside_1_to_20_RPM,True,True,4.011056685442275e-06,2.5112162203730217e-05,outside_initial_1_to_20_RPM_screen
+disk,2,1.2,5,1021.2453134719173,candidate_outside_1_to_20_RPM,True,False,8.972687331860245e-06,4.032855559858103e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.2,10,1447.3618906196657,candidate_outside_1_to_20_RPM,True,False,1.714622848164825e-05,5.715572322058702e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.2,20,2047.97146446169,candidate_outside_1_to_20_RPM,True,False,3.3458358844864675e-05,8.087354720685513e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.2,50,3238.610446558147,candidate_outside_1_to_20_RPM,True,False,8.236692091910346e-05,0.00012789138881052705,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,2,1.2,100,4580.184421260748,candidate_outside_1_to_20_RPM,True,False,0.0001638719253838474,0.0001808695909277708,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,0.92,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,0.92,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,0.92,1,421.30474382905356,candidate_outside_1_to_20_RPM,True,True,1.4050304005673084e-05,8.685571118661483e-05,outside_initial_1_to_20_RPM_screen
+disk,5,0.92,2,635.9185837691756,candidate_outside_1_to_20_RPM,True,False,2.506910428401421e-05,0.0001311002585635916,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,5,0.92,5,1021.2453134719175,candidate_outside_1_to_20_RPM,True,False,5.607929582412651e-05,0.00021053878290435685,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,0.92,10,1447.3618906196657,candidate_outside_1_to_20_RPM,True,False,0.00010716392801030149,0.00029838649622512337,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,0.92,20,2047.9714644616902,candidate_outside_1_to_20_RPM,True,False,0.00020911474278040418,0.00042220748909461135,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,0.92,50,3238.6104465581475,candidate_outside_1_to_20_RPM,True,False,0.0005147932557443965,0.0006676682798196634,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,0.92,100,4580.184421260749,candidate_outside_1_to_20_RPM,True,False,0.001024199533649046,0.0009442456585199801,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,0.98,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,0.98,0.2,353.76301940278427,candidate_outside_1_to_20_RPM,True,True,2.8770085089890127e-06,7.601299323060673e-05,outside_initial_1_to_20_RPM_screen
+disk,5,0.98,0.25,421.3047438290532,candidate_outside_1_to_20_RPM,True,True,3.512576001418272e-06,9.052567081421818e-05,outside_initial_1_to_20_RPM_screen
+disk,5,0.98,0.5,635.9185837691751,candidate_outside_1_to_20_RPM,True,True,6.267276071003553e-06,0.00013663970610853195,outside_initial_1_to_20_RPM_screen
+disk,5,0.98,1,911.9493898185264,candidate_outside_1_to_20_RPM,True,True,1.1454575595338298e-05,0.00019595039332250233,outside_initial_1_to_20_RPM_screen
+disk,5,0.98,2,1294.0408140237873,candidate_outside_1_to_20_RPM,True,False,2.1687993913781512e-05,0.00027805030554797674,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,0.98,5,2047.9714644616886,candidate_outside_1_to_20_RPM,True,False,5.227868569510103e-05,0.00044004724215494664,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,0.98,10,2896.6549439908054,candidate_outside_1_to_20_RPM,True,False,0.00010322691442395912,0.0006224037012706583,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,0.98,20,4096.625117823513,candidate_outside_1_to_20_RPM,True,False,0.0002051097983977169,0.0008802410661101493,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,0.98,50,6477.393433738267,candidate_outside_1_to_20_RPM,True,False,0.000510747594742732,0.0013917963049442704,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,0.98,100,9160.429842771628,candidate_outside_1_to_20_RPM,True,False,0.0010201403037192486,0.0019682998319144477,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+disk,5,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,5,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,5,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,5,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,5,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,5,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,5,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,5,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,5,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,5,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,5,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,5,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,5,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,5,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.02,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.02,0.2,353.76301940278427,candidate_outside_1_to_20_RPM,True,True,2.8770085089890127e-06,7.806739845305558e-05,outside_initial_1_to_20_RPM_screen
+disk,5,1.02,0.25,421.3047438290532,candidate_outside_1_to_20_RPM,True,True,3.512576001418272e-06,9.297231056595382e-05,outside_initial_1_to_20_RPM_screen
+disk,5,1.02,0.5,635.9185837691751,candidate_outside_1_to_20_RPM,True,True,6.267276071003553e-06,0.00014033267113849229,outside_initial_1_to_20_RPM_screen
+disk,5,1.02,1,911.9493898185264,candidate_outside_1_to_20_RPM,True,True,1.1454575595338298e-05,0.0002012463498987862,outside_initial_1_to_20_RPM_screen
+disk,5,1.02,2,1294.0408140237873,candidate_outside_1_to_20_RPM,True,False,2.1687993913781512e-05,0.0002855651786708951,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,1.02,5,2047.9714644616886,candidate_outside_1_to_20_RPM,True,False,5.227868569510103e-05,0.0004519404108618372,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,1.02,10,2896.6549439908054,candidate_outside_1_to_20_RPM,True,False,0.00010322691442395912,0.0006392254229266221,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,1.02,20,4096.625117823513,candidate_outside_1_to_20_RPM,True,False,0.0002051097983977169,0.0009040313651942075,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,1.02,50,6477.393433738267,candidate_outside_1_to_20_RPM,True,False,0.000510747594742732,0.0014294124212941158,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,1.02,100,9160.429842771628,candidate_outside_1_to_20_RPM,True,False,0.0010201403037192486,0.002021497124668892,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.08,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.08,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.08,1,421.3047438290532,candidate_outside_1_to_20_RPM,True,True,1.4050304005673089e-05,9.664227019355725e-05,outside_initial_1_to_20_RPM_screen
+disk,5,1.08,2,635.9185837691751,candidate_outside_1_to_20_RPM,True,False,2.506910428401421e-05,0.00014587211868343278,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,5,1.08,5,1021.2453134719166,candidate_outside_1_to_20_RPM,True,False,5.6079295824126517e-05,0.00023426146266822783,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,1.08,10,1447.3618906196646,candidate_outside_1_to_20_RPM,True,False,0.00010716392801030153,0.00033200750988429195,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,1.08,20,2047.9714644616886,candidate_outside_1_to_20_RPM,True,False,0.00020911474278040412,0.0004697801639221728,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,1.08,50,3238.610446558145,candidate_outside_1_to_20_RPM,True,False,0.0005147932557443966,0.0007428985085317375,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,1.08,100,4580.184421260747,candidate_outside_1_to_20_RPM,True,False,0.0010241995336490466,0.0010506395355363153,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.2,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,5,1.2,2,353.7630194027846,candidate_outside_1_to_20_RPM,True,False,2.877008508989013e-05,8.73122219540754e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,5,1.2,5,635.9185837691755,candidate_outside_1_to_20_RPM,True,False,6.267276071003553e-05,0.00015695101377331385,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,5,1.2,10,911.9493898185269,candidate_outside_1_to_20_RPM,True,False,0.00011454575595338299,0.00022507815449206362,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,5,1.2,20,1294.040814023788,candidate_outside_1_to_20_RPM,True,False,0.0002168799391378151,0.0003193821077240275,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,1.2,50,2047.97146446169,candidate_outside_1_to_20_RPM,True,False,0.0005227868569510105,0.0005054596700428445,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,5,1.2,100,2896.654943990808,candidate_outside_1_to_20_RPM,True,False,0.0010322691442395913,0.0007149231703784595,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,0.92,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,0.92,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,0.92,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,0.92,2,421.30474382905356,candidate_outside_1_to_20_RPM,True,False,0.00011240243204538467,0.0003474228447464593,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,10,0.92,5,715.8214488961814,candidate_outside_1_to_20_RPM,True,False,0.00024251475549882104,0.0005902917727576119,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,10,0.92,10,1021.2453134719175,candidate_outside_1_to_20_RPM,True,False,0.0004486343665930121,0.0008421551316174274,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,0.92,20,1447.3618906196657,candidate_outside_1_to_20_RPM,True,False,0.0008573114240824119,0.0011935459849004935,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,0.92,50,2289.8481681859603,candidate_outside_1_to_20_RPM,True,False,0.002080547218044726,0.0018882900709787202,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,0.92,100,3238.6104465581475,candidate_outside_1_to_20_RPM,True,False,0.004118346045955172,0.0026706731192786535,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,0.98,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,0.98,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,0.98,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,0.98,0.5,421.3047438290532,candidate_outside_1_to_20_RPM,True,True,2.8100608011346178e-05,0.00036210268325687273,outside_initial_1_to_20_RPM_screen
+disk,10,0.98,1,635.9185837691751,candidate_outside_1_to_20_RPM,True,False,5.013820856802842e-05,0.0005465588244341278,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,10,0.98,2,911.9493898185264,candidate_outside_1_to_20_RPM,True,False,9.163660476270639e-05,0.0007838015732900093,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,10,0.98,5,1447.3618906196646,candidate_outside_1_to_20_RPM,True,False,0.00021432785602060306,0.0012439775053892457,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,0.98,10,2047.9714644616886,candidate_outside_1_to_20_RPM,True,False,0.00041822948556080825,0.0017601889686197866,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,0.98,20,2896.6549439908054,candidate_outside_1_to_20_RPM,True,False,0.000825815315391673,0.002489614805082633,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,0.98,50,4580.184421260747,candidate_outside_1_to_20_RPM,True,False,0.002048399067298093,0.003936573449604421,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,0.98,100,6477.393433738267,candidate_outside_1_to_20_RPM,True,False,0.004085980757941856,0.005567185219777082,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+disk,10,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,10,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,10,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,10,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,10,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,10,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,10,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,10,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,10,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,10,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,10,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,10,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,10,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,10,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.02,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.02,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.02,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.02,0.5,421.3047438290532,candidate_outside_1_to_20_RPM,True,True,2.8100608011346178e-05,0.00037188924226381527,outside_initial_1_to_20_RPM_screen
+disk,10,1.02,1,635.9185837691751,candidate_outside_1_to_20_RPM,True,False,5.013820856802842e-05,0.0005613306845539691,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,10,1.02,2,911.9493898185264,candidate_outside_1_to_20_RPM,True,False,9.163660476270639e-05,0.0008049853995951448,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,10,1.02,5,1447.3618906196646,candidate_outside_1_to_20_RPM,True,False,0.00021432785602060306,0.0012775985190484147,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,1.02,10,2047.9714644616886,candidate_outside_1_to_20_RPM,True,False,0.00041822948556080825,0.0018077616434473487,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,1.02,20,2896.6549439908054,candidate_outside_1_to_20_RPM,True,False,0.000825815315391673,0.0025569016917064884,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,1.02,50,4580.184421260747,candidate_outside_1_to_20_RPM,True,False,0.002048399067298093,0.004042967326620758,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,1.02,100,6477.393433738267,candidate_outside_1_to_20_RPM,True,False,0.004085980757941856,0.005717649685176463,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.08,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.08,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.08,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.08,2,421.3047438290532,candidate_outside_1_to_20_RPM,True,False,0.00011240243204538471,0.000386569080774229,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,10,1.08,5,715.8214488961811,candidate_outside_1_to_20_RPM,True,False,0.0002425147554988212,0.0006568035218007227,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,10,1.08,10,1021.2453134719166,candidate_outside_1_to_20_RPM,True,False,0.00044863436659301213,0.0009370458506729113,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,1.08,20,1447.3618906196646,candidate_outside_1_to_20_RPM,True,False,0.0008573114240824122,0.0013280300395371678,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,1.08,50,2289.848168185959,candidate_outside_1_to_20_RPM,True,False,0.0020805472180447267,0.0021010551493988562,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,1.08,100,3238.610446558145,candidate_outside_1_to_20_RPM,True,False,0.004118346045955173,0.00297159403412695,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.2,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.2,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,10,1.2,5,421.3047438290535,candidate_outside_1_to_20_RPM,True,False,0.0002810060801134617,0.0004159287577950569,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,10,1.2,10,635.9185837691755,candidate_outside_1_to_20_RPM,True,False,0.0005013820856802842,0.0006278040550932554,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,10,1.2,20,911.9493898185269,candidate_outside_1_to_20_RPM,True,False,0.0009163660476270639,0.0009003126179682545,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,10,1.2,50,1447.3618906196657,candidate_outside_1_to_20_RPM,True,False,0.0021432785602060306,0.0014288930805146755,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,10,1.2,100,2047.97146446169,candidate_outside_1_to_20_RPM,True,False,0.004182294855608084,0.002021838680171378,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,0.92,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,0.92,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,0.92,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,0.92,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,0.92,5,487.02491292618294,candidate_outside_1_to_20_RPM,True,False,0.001084757079681904,0.0016064721149198953,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,20,0.92,10,715.8214488961814,candidate_outside_1_to_20_RPM,True,False,0.0019401180439905684,0.0023611670910304475,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,20,0.92,20,1021.2453134719175,candidate_outside_1_to_20_RPM,True,False,0.0035890749327440966,0.0033686205264697095,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,0.92,50,1618.6145915089498,candidate_outside_1_to_20_RPM,True,False,0.008490400896868568,0.005339068160678876,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,0.92,100,2289.8481681859603,candidate_outside_1_to_20_RPM,True,False,0.016644377744357806,0.007553160283914881,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,0.98,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,0.98,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,0.98,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,0.98,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,0.98,1,421.3047438290532,candidate_outside_1_to_20_RPM,True,False,0.00022480486409076942,0.001448410733027491,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,20,0.98,2,635.9185837691751,candidate_outside_1_to_20_RPM,True,False,0.00040110566854422737,0.002186235297736511,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,20,0.98,5,1021.2453134719166,candidate_outside_1_to_20_RPM,True,False,0.0008972687331860243,0.0035109566050529335,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,0.98,10,1447.3618906196646,candidate_outside_1_to_20_RPM,True,False,0.0017146228481648245,0.004975910021556983,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,0.98,20,2047.9714644616886,candidate_outside_1_to_20_RPM,True,False,0.003345835884486466,0.007040755874479146,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,0.98,50,3238.610446558145,candidate_outside_1_to_20_RPM,False,False,0.008236692091910346,0.011134073849387053,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,0.98,100,4580.184421260747,candidate_outside_1_to_20_RPM,False,False,0.016387192538384745,0.015746293798417684,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+disk,20,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,20,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,20,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,20,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,20,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,20,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,20,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,20,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,20,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,20,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,20,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,20,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,20,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,20,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.02,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.02,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.02,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.02,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.02,1,421.3047438290532,candidate_outside_1_to_20_RPM,True,False,0.00022480486409076942,0.001487556969055261,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,20,1.02,2,635.9185837691751,candidate_outside_1_to_20_RPM,True,False,0.00040110566854422737,0.0022453227382158766,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,20,1.02,5,1021.2453134719166,candidate_outside_1_to_20_RPM,True,False,0.0008972687331860243,0.0036058473241084186,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,1.02,10,1447.3618906196646,candidate_outside_1_to_20_RPM,True,False,0.0017146228481648245,0.005110394076193659,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,1.02,20,2047.9714644616886,candidate_outside_1_to_20_RPM,True,False,0.003345835884486466,0.007231046573789395,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,1.02,50,3238.610446558145,candidate_outside_1_to_20_RPM,False,False,0.008236692091910346,0.011434994764235354,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,1.02,100,4580.184421260747,candidate_outside_1_to_20_RPM,False,False,0.016387192538384745,0.016171869306483032,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.08,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.08,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.08,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.08,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.08,5,487.0249129261824,candidate_outside_1_to_20_RPM,True,False,0.0010847570796819045,0.0017874830574460788,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,20,1.08,10,715.8214488961811,candidate_outside_1_to_20_RPM,True,False,0.0019401180439905697,0.002627214087202891,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,20,1.08,20,1021.2453134719166,candidate_outside_1_to_20_RPM,True,False,0.003589074932744097,0.003748183402691645,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,1.08,50,1618.6145915089485,candidate_outside_1_to_20_RPM,True,False,0.008490400896868568,0.005940653305544096,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,1.08,100,2289.848168185959,candidate_outside_1_to_20_RPM,True,False,0.016644377744357813,0.008404220597595425,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.2,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.2,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.2,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,20,1.2,10,421.3047438290535,candidate_outside_1_to_20_RPM,True,False,0.0022480486409076936,0.0016637150311802275,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,20,1.2,20,635.9185837691755,candidate_outside_1_to_20_RPM,True,False,0.004011056685442274,0.0025112162203730216,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,20,1.2,50,1021.2453134719173,candidate_outside_1_to_20_RPM,True,False,0.008972687331860246,0.004032855559858103,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,20,1.2,100,1447.3618906196657,candidate_outside_1_to_20_RPM,True,False,0.017146228481648245,0.005715572322058702,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,50,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.92,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.92,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.92,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.92,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.92,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.92,10,421.3047438290535,candidate_outside_1_to_20_RPM,False,False,0.014050304005673085,0.008685571118661481,particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,50,0.92,20,635.9185837691756,candidate_outside_1_to_20_RPM,False,False,0.025069104284014217,0.01311002585635916,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,50,0.92,50,1021.2453134719173,candidate_outside_1_to_20_RPM,False,False,0.05607929582412652,0.02105387829043568,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,50,0.92,100,1447.3618906196657,candidate_outside_1_to_20_RPM,False,False,0.10716392801030152,0.02983864962251234,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,50,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.98,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.98,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.98,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.98,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.98,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,0.98,2,353.76301940278427,candidate_outside_1_to_20_RPM,True,False,0.002877008508989013,0.007601299323060674,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,50,0.98,5,635.9185837691751,candidate_outside_1_to_20_RPM,False,False,0.006267276071003553,0.013663970610853197,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,50,0.98,10,911.9493898185264,candidate_outside_1_to_20_RPM,False,False,0.011454575595338296,0.019595039332250232,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,50,0.98,20,1294.0408140237873,candidate_outside_1_to_20_RPM,False,False,0.021687993913781515,0.027805030554797674,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,50,0.98,50,2047.9714644616886,candidate_outside_1_to_20_RPM,False,False,0.052278685695101045,0.04400472421549467,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,50,0.98,100,2896.6549439908054,candidate_outside_1_to_20_RPM,False,False,0.10322691442395912,0.06224037012706583,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,50,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+disk,50,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,50,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,50,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,50,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,50,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,50,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,50,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,50,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,50,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,50,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,50,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,50,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,50,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,50,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.02,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.02,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.02,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.02,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.02,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.02,2,353.76301940278427,candidate_outside_1_to_20_RPM,True,False,0.002877008508989013,0.007806739845305558,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,50,1.02,5,635.9185837691751,candidate_outside_1_to_20_RPM,False,False,0.006267276071003553,0.01403326711384923,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,50,1.02,10,911.9493898185264,candidate_outside_1_to_20_RPM,False,False,0.011454575595338296,0.02012463498987862,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,50,1.02,20,1294.0408140237873,candidate_outside_1_to_20_RPM,False,False,0.021687993913781515,0.028556517867089508,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,50,1.02,50,2047.9714644616886,candidate_outside_1_to_20_RPM,False,False,0.052278685695101045,0.04519404108618372,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,50,1.02,100,2896.6549439908054,candidate_outside_1_to_20_RPM,False,False,0.10322691442395912,0.06392254229266221,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,50,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.08,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.08,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.08,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.08,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.08,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.08,10,421.3047438290532,candidate_outside_1_to_20_RPM,False,False,0.014050304005673088,0.009664227019355726,particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,50,1.08,20,635.9185837691751,candidate_outside_1_to_20_RPM,False,False,0.025069104284014213,0.01458721186834328,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,50,1.08,50,1021.2453134719166,candidate_outside_1_to_20_RPM,False,False,0.056079295824126525,0.023426146266822788,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,50,1.08,100,1447.3618906196648,candidate_outside_1_to_20_RPM,False,False,0.10716392801030154,0.03320075098842921,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,50,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.2,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.2,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.2,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.2,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,50,1.2,20,353.7630194027846,candidate_outside_1_to_20_RPM,True,False,0.02877008508989013,0.00873122219540754,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,50,1.2,50,635.9185837691755,candidate_outside_1_to_20_RPM,False,False,0.06267276071003551,0.015695101377331384,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,50,1.2,100,911.9493898185269,candidate_outside_1_to_20_RPM,False,False,0.11454575595338297,0.02250781544920636,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,100,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.92,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.92,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.92,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.92,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.92,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.92,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.92,20,421.3047438290535,candidate_outside_1_to_20_RPM,False,False,0.11240243204538468,0.034742284474645925,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,100,0.92,50,715.8214488961814,candidate_outside_1_to_20_RPM,False,False,0.2425147554988211,0.059029177275761194,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,100,0.92,100,1021.2453134719173,candidate_outside_1_to_20_RPM,False,False,0.44863436659301215,0.08421551316174272,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,100,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.98,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.98,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.98,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.98,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.98,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.98,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,0.98,5,421.3047438290532,candidate_outside_1_to_20_RPM,False,False,0.028100608011346177,0.03621026832568727,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,100,0.98,10,635.9185837691751,candidate_outside_1_to_20_RPM,False,False,0.050138208568028426,0.05465588244341279,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,100,0.98,20,911.9493898185264,candidate_outside_1_to_20_RPM,False,False,0.09163660476270637,0.07838015732900093,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,100,0.98,50,1447.3618906196648,candidate_outside_1_to_20_RPM,False,False,0.21432785602060309,0.1243977505389246,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,100,0.98,100,2047.9714644616886,candidate_outside_1_to_20_RPM,False,False,0.41822948556080836,0.1760188968619787,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,100,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+disk,100,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,100,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,100,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,100,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,100,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,100,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,100,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,100,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,100,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,100,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,100,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,100,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,100,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,100,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.02,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.02,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.02,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.02,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.02,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.02,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.02,5,421.3047438290532,candidate_outside_1_to_20_RPM,False,False,0.028100608011346177,0.03718892422638153,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,100,1.02,10,635.9185837691751,candidate_outside_1_to_20_RPM,False,False,0.050138208568028426,0.05613306845539692,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,100,1.02,20,911.9493898185264,candidate_outside_1_to_20_RPM,False,False,0.09163660476270637,0.08049853995951448,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,100,1.02,50,1447.3618906196648,candidate_outside_1_to_20_RPM,False,False,0.21432785602060309,0.12775985190484151,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,100,1.02,100,2047.9714644616886,candidate_outside_1_to_20_RPM,False,False,0.41822948556080836,0.18077616434473487,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,100,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.08,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.08,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.08,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.08,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.08,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.08,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.08,20,421.3047438290532,candidate_outside_1_to_20_RPM,False,False,0.1124024320453847,0.038656908077422905,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,100,1.08,50,715.8214488961811,candidate_outside_1_to_20_RPM,False,False,0.2425147554988212,0.06568035218007229,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,100,1.08,100,1021.2453134719166,candidate_outside_1_to_20_RPM,False,False,0.4486343665930122,0.09370458506729115,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,100,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.2,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.2,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.2,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.2,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.2,20,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,100,1.2,50,421.3047438290535,candidate_outside_1_to_20_RPM,False,False,0.28100608011346173,0.041592875779505684,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,100,1.2,100,635.9185837691755,candidate_outside_1_to_20_RPM,False,False,0.5013820856802841,0.06278040550932554,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,200,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.92,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.92,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.92,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.92,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.92,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.92,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.92,20,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.92,50,487.0249129261828,candidate_outside_1_to_20_RPM,False,False,1.084757079681904,0.16064721149198952,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,200,0.92,100,715.8214488961814,candidate_outside_1_to_20_RPM,False,False,1.9401180439905688,0.23611670910304478,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,200,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.98,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.98,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.98,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.98,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.98,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.98,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.98,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,0.98,10,421.3047438290532,candidate_outside_1_to_20_RPM,False,False,0.2248048640907694,0.1448410733027491,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,200,0.98,20,635.9185837691751,candidate_outside_1_to_20_RPM,False,False,0.4011056685442274,0.21862352977365115,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,200,0.98,50,1021.2453134719166,candidate_outside_1_to_20_RPM,False,False,0.8972687331860244,0.3510956605052934,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,200,0.98,100,1447.3618906196648,candidate_outside_1_to_20_RPM,False,False,1.7146228481648247,0.4975910021556984,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,200,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+disk,200,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,200,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,200,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,200,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,200,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,200,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,200,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,200,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,200,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,200,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,200,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,200,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,200,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,200,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.02,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.02,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.02,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.02,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.02,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.02,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.02,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.02,10,421.3047438290532,candidate_outside_1_to_20_RPM,False,False,0.2248048640907694,0.14875569690552612,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,200,1.02,20,635.9185837691751,candidate_outside_1_to_20_RPM,False,False,0.4011056685442274,0.2245322738215877,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,200,1.02,50,1021.2453134719166,candidate_outside_1_to_20_RPM,False,False,0.8972687331860244,0.3605847324108419,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,200,1.02,100,1447.3618906196648,candidate_outside_1_to_20_RPM,False,False,1.7146228481648247,0.5110394076193661,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+disk,200,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.08,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.08,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.08,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.08,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.08,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.08,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.08,20,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.08,50,487.0249129261825,candidate_outside_1_to_20_RPM,False,False,1.0847570796819046,0.17874830574460795,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,200,1.08,100,715.8214488961811,candidate_outside_1_to_20_RPM,False,False,1.9401180439905696,0.26272140872028915,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,200,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.2,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.2,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.2,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.2,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.2,20,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.2,50,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,200,1.2,100,421.3047438290535,candidate_outside_1_to_20_RPM,False,False,2.248048640907694,0.16637150311802273,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,500,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.92,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.92,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.92,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.92,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.92,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.92,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.92,20,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.92,50,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.92,100,421.3047438290535,candidate_outside_1_to_20_RPM,False,False,14.05030400567309,0.8685571118661483,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; radius/gap>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,500,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.98,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.98,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.98,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.98,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.98,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.98,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.98,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.98,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,0.98,20,353.76301940278415,candidate_outside_1_to_20_RPM,False,False,2.877008508989014,0.7601299323060674,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; radius/gap>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,500,0.98,50,635.9185837691751,candidate_outside_1_to_20_RPM,False,False,6.267276071003555,1.3663970610853198,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; radius/gap>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,500,0.98,100,911.9493898185262,candidate_outside_1_to_20_RPM,False,False,11.4545755953383,1.9595039332250233,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; radius/gap>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,500,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+disk,500,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,500,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,500,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,500,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,500,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,500,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,500,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,500,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,500,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,500,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,500,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,500,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,500,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,500,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.02,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.02,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.02,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.02,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.02,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.02,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.02,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.02,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.02,20,353.76301940278415,candidate_outside_1_to_20_RPM,False,False,2.877008508989014,0.7806739845305558,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; radius/gap>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,500,1.02,50,635.9185837691751,candidate_outside_1_to_20_RPM,False,False,6.267276071003555,1.4033267113849233,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; radius/gap>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,500,1.02,100,911.9493898185262,candidate_outside_1_to_20_RPM,False,False,11.4545755953383,2.012463498987862,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; radius/gap>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,500,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.08,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.08,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.08,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.08,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.08,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.08,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.08,20,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.08,50,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.08,100,421.30474382905317,candidate_outside_1_to_20_RPM,False,False,14.05030400567309,0.9664227019355726,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; radius/gap>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,500,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.2,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.2,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.2,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.2,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.2,20,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.2,50,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,500,1.2,100,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.92,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.92,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.92,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.92,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.92,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.92,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.92,20,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.92,50,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.92,100,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.98,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.98,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.98,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.98,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.98,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.98,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.98,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.98,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.98,20,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,0.98,50,421.30474382905317,candidate_outside_1_to_20_RPM,False,False,28.10060801134618,3.6210268325687274,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; radius/gap>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,1000,0.98,100,635.9185837691751,candidate_outside_1_to_20_RPM,False,False,50.13820856802844,5.465588244341279,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; radius/gap>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,1000,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+disk,1000,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,1000,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,1000,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,1000,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,1000,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,1000,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,1000,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,1000,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,1000,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,1000,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,1000,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,1000,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,1000,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+disk,1000,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.02,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.02,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.02,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.02,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.02,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.02,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.02,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.02,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.02,20,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.02,50,421.30474382905317,candidate_outside_1_to_20_RPM,False,False,28.10060801134618,3.718892422638153,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; radius/gap>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,1000,1.02,100,635.9185837691751,candidate_outside_1_to_20_RPM,False,False,50.13820856802844,5.613306845539693,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; d/depth>0.01; radius/gap>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+disk,1000,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.08,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.08,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.08,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.08,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.08,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.08,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.08,20,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.08,50,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.08,100,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.2,1,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.2,2,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.2,5,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.2,10,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.2,20,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.2,50,,below_gravity_floor,False,False,,,below_gravity_floor
+disk,1000,1.2,100,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,0.92,0.25,213.64097199536525,candidate_outside_1_to_20_RPM,True,True,5.603349394509099e-07,7.047037122861838e-06,outside_initial_1_to_20_RPM_screen
+tube,2,0.92,0.5,397.65417623085176,candidate_outside_1_to_20_RPM,True,True,1.0847570796819043e-06,1.3116789891878273e-05,outside_initial_1_to_20_RPM_screen
+tube,2,0.92,1,584.4657655784631,candidate_outside_1_to_20_RPM,True,True,1.940118043990569e-06,1.9278848568254252e-05,outside_initial_1_to_20_RPM_screen
+tube,2,0.92,2,833.8433067382842,candidate_outside_1_to_20_RPM,True,True,3.5890749327440975e-06,2.7504671423054737e-05,outside_initial_1_to_20_RPM_screen
+tube,2,0.92,5,1321.5932798067852,candidate_outside_1_to_20_RPM,True,True,8.490400896868567e-06,4.359330898534384e-05,outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,0.92,10,1869.6532001674532,candidate_outside_1_to_20_RPM,True,False,1.664437774435781e-05,6.167129547015592e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,0.92,20,2644.3143565715436,candidate_outside_1_to_20_RPM,True,False,3.294676836764138e-05,8.722381882666422e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,0.92,50,4181.127900084377,candidate_outside_1_to_20_RPM,True,False,8.184949314970242e-05,0.0001379162585347495,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,0.92,100,5913.0279425114595,candidate_outside_1_to_20_RPM,True,False,0.00016335255236347887,0.00019504370828410942,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,0.98,0.1,343.9938828650534,candidate_outside_1_to_20_RPM,True,True,2.2480486409076942e-07,1.1826224112959678e-05,outside_initial_1_to_20_RPM_screen
+tube,2,0.98,0.2,519.2253493959333,candidate_outside_1_to_20_RPM,True,True,4.0110566854422765e-07,1.785053645705371e-05,outside_initial_1_to_20_RPM_screen
+tube,2,0.98,0.25,584.4657655784628,candidate_outside_1_to_20_RPM,True,True,4.850295109976425e-07,2.009344780353259e-05,outside_initial_1_to_20_RPM_screen
+tube,2,0.98,0.5,833.8433067382838,candidate_outside_1_to_20_RPM,True,True,8.972687331860246e-07,2.866684063811337e-05,outside_initial_1_to_20_RPM_screen
+tube,2,0.98,1,1181.7660350560454,candidate_outside_1_to_20_RPM,True,True,1.7146228481648243e-06,4.0628135196052844e-05,outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,0.98,2,1672.1616985705166,candidate_outside_1_to_20_RPM,True,True,3.3458358844864662e-06,5.748753098659025e-05,outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,0.98,5,2644.314356571542,candidate_outside_1_to_20_RPM,True,True,8.236692091910346e-06,9.090933229821335e-05,outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,0.98,10,3739.704919977835,candidate_outside_1_to_20_RPM,True,False,1.6387192538384742e-05,0.00012856795048691495,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,0.98,20,5288.769591970998,candidate_outside_1_to_20_RPM,True,False,3.268784606353486e-05,0.00018182350789357435,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,0.98,50,8362.29143865072,candidate_outside_1_to_20_RPM,True,False,8.158952875789254e-05,0.00028748863737836593,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,0.98,100,11826.068485060581,candidate_outside_1_to_20_RPM,True,False,0.00016309224062252358,0.0004065704166443019,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+tube,2,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,2,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,2,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,2,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,2,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,2,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,2,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,2,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,2,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,2,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,2,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,2,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,2,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,2,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,1.02,0.1,343.9938828650534,candidate_outside_1_to_20_RPM,True,True,2.2480486409076942e-07,1.214585179168832e-05,outside_initial_1_to_20_RPM_screen
+tube,2,1.02,0.2,519.2253493959333,candidate_outside_1_to_20_RPM,True,True,4.0110566854422765e-07,1.833298338832544e-05,outside_initial_1_to_20_RPM_screen
+tube,2,1.02,0.25,584.4657655784628,candidate_outside_1_to_20_RPM,True,True,4.850295109976425e-07,2.0636513960384828e-05,outside_initial_1_to_20_RPM_screen
+tube,2,1.02,0.5,833.8433067382838,candidate_outside_1_to_20_RPM,True,True,8.972687331860246e-07,2.9441620114819142e-05,outside_initial_1_to_20_RPM_screen
+tube,2,1.02,1,1181.7660350560454,candidate_outside_1_to_20_RPM,True,True,1.7146228481648243e-06,4.172619290405428e-05,outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,1.02,2,1672.1616985705166,candidate_outside_1_to_20_RPM,True,True,3.3458358844864662e-06,5.904124804028189e-05,outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,1.02,5,2644.314356571542,candidate_outside_1_to_20_RPM,True,False,8.236692091910346e-06,9.336634127924617e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,1.02,10,3739.704919977835,candidate_outside_1_to_20_RPM,True,False,1.6387192538384742e-05,0.00013204275995953432,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,1.02,20,5288.769591970998,candidate_outside_1_to_20_RPM,True,False,3.268784606353486e-05,0.00018673765675556288,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,1.02,50,8362.29143865072,candidate_outside_1_to_20_RPM,True,False,8.158952875789254e-05,0.00029525860055075427,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,1.02,100,11826.068485060581,candidate_outside_1_to_20_RPM,True,False,0.00016309224062252358,0.0004175588062833372,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,1.08,0.25,213.64097199536474,candidate_outside_1_to_20_RPM,True,True,5.603349394509095e-07,7.841069474733576e-06,outside_initial_1_to_20_RPM_screen
+tube,2,1.08,0.5,397.6541762308515,candidate_outside_1_to_20_RPM,True,True,1.0847570796819045e-06,1.4594738048709617e-05,outside_initial_1_to_20_RPM_screen
+tube,2,1.08,1,584.4657655784628,candidate_outside_1_to_20_RPM,True,True,1.94011804399057e-06,2.1451113195663175e-05,outside_initial_1_to_20_RPM_screen
+tube,2,1.08,2,833.8433067382838,candidate_outside_1_to_20_RPM,True,True,3.5890749327440983e-06,3.060378932987779e-05,outside_initial_1_to_20_RPM_screen
+tube,2,1.08,5,1321.5932798067843,candidate_outside_1_to_20_RPM,True,False,8.490400896868569e-06,4.850523112453749e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,1.08,10,1869.653200167452,candidate_outside_1_to_20_RPM,True,False,1.664437774435781e-05,6.862017383299036e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,1.08,20,2644.314356571542,candidate_outside_1_to_20_RPM,True,False,3.294676836764138e-05,9.705185475079535e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,1.08,50,4181.127900084374,candidate_outside_1_to_20_RPM,True,False,8.184949314970241e-05,0.00015345611865134087,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,1.08,100,5913.027942511456,candidate_outside_1_to_20_RPM,True,False,0.00016335255236347884,0.00021702046414710755,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,2,1.2,1,343.9938828650537,candidate_outside_1_to_20_RPM,True,True,2.2480486409076942e-06,1.358417634596721e-05,outside_initial_1_to_20_RPM_screen
+tube,2,1.2,2,519.2253493959337,candidate_outside_1_to_20_RPM,True,True,4.0110566854422765e-06,2.05039945790482e-05,outside_initial_1_to_20_RPM_screen
+tube,2,1.2,5,833.8433067382842,candidate_outside_1_to_20_RPM,True,False,8.972687331860245e-06,3.292812775999511e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,2,1.2,10,1181.7660350560461,candidate_outside_1_to_20_RPM,True,False,1.714622848164824e-05,4.6667452590060724e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,1.2,20,1672.1616985705177,candidate_outside_1_to_20_RPM,True,False,3.345835884486467e-05,6.603297478189426e-05,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,1.2,50,2644.3143565715436,candidate_outside_1_to_20_RPM,True,False,8.236692091910348e-05,0.0001044228816938938,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,2,1.2,100,3739.7049199778367,candidate_outside_1_to_20_RPM,True,False,0.0001638719253838474,0.0001476794025863213,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,0.92,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,0.92,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,0.92,1,343.9938828650538,candidate_outside_1_to_20_RPM,True,True,1.4050304005673084e-05,7.091739121791706e-05,outside_initial_1_to_20_RPM_screen
+tube,5,0.92,2,519.2253493959337,candidate_outside_1_to_20_RPM,True,True,2.5069104284014214e-05,0.0001070429128759134,outside_initial_1_to_20_RPM_screen
+tube,5,0.92,5,833.8433067382842,candidate_outside_1_to_20_RPM,True,False,5.6079295824126496e-05,0.0001719041963940921,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,5,0.92,10,1181.7660350560466,candidate_outside_1_to_20_RPM,True,False,0.00010716392801030154,0.00024363155396281712,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,0.92,20,1672.161698570518,candidate_outside_1_to_20_RPM,True,False,0.00020911474278040418,0.00034473097128783034,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,0.92,50,2644.3143565715436,candidate_outside_1_to_20_RPM,True,False,0.0005147932557443964,0.0005451488676666514,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,0.92,100,3739.704919977837,candidate_outside_1_to_20_RPM,True,False,0.001024199533649046,0.0007709733517374127,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,0.98,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,0.98,0.2,288.8462958010421,candidate_outside_1_to_20_RPM,True,True,2.8770085089890127e-06,6.206434907887278e-05,outside_initial_1_to_20_RPM_screen
+tube,5,0.98,0.25,343.9938828650534,candidate_outside_1_to_20_RPM,True,True,3.5125760014182726e-06,7.391390070599798e-05,outside_initial_1_to_20_RPM_screen
+tube,5,0.98,0.5,519.2253493959333,candidate_outside_1_to_20_RPM,True,True,6.267276071003556e-06,0.0001115658528565857,outside_initial_1_to_20_RPM_screen
+tube,5,0.98,1,744.6035587659528,candidate_outside_1_to_20_RPM,True,True,1.1454575595338291e-05,0.00015999282617926624,outside_initial_1_to_20_RPM_screen
+tube,5,0.98,2,1056.5799002313536,candidate_outside_1_to_20_RPM,True,True,2.1687993913781502e-05,0.00022702712380583245,outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,0.98,5,1672.1616985705166,candidate_outside_1_to_20_RPM,True,False,5.227868569510103e-05,0.00035929706866618907,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,0.98,10,2365.108857895886,candidate_outside_1_to_20_RPM,True,False,0.0001032269144239591,0.0005081904940442542,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,0.98,20,3344.8804020455414,candidate_outside_1_to_20_RPM,True,False,0.0002051097983977169,0.0007187138208711133,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,0.98,50,5288.769591970998,candidate_outside_1_to_20_RPM,True,False,0.000510747594742732,0.0011363969243348396,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,0.98,100,7479.459646451341,candidate_outside_1_to_20_RPM,True,False,0.0010201403037192484,0.001607110082998764,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+tube,5,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,5,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,5,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,5,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,5,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,5,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,5,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,5,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,5,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,5,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,5,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,5,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,5,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,5,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.02,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.02,0.2,288.8462958010421,candidate_outside_1_to_20_RPM,True,True,2.8770085089890127e-06,6.374176391884231e-05,outside_initial_1_to_20_RPM_screen
+tube,5,1.02,0.25,343.9938828650534,candidate_outside_1_to_20_RPM,True,True,3.5125760014182726e-06,7.5911573698052e-05,outside_initial_1_to_20_RPM_screen
+tube,5,1.02,0.5,519.2253493959333,candidate_outside_1_to_20_RPM,True,True,6.267276071003556e-06,0.00011458114617703396,outside_initial_1_to_20_RPM_screen
+tube,5,1.02,1,744.6035587659528,candidate_outside_1_to_20_RPM,True,True,1.1454575595338291e-05,0.00016431695661654373,outside_initial_1_to_20_RPM_screen
+tube,5,1.02,2,1056.5799002313536,candidate_outside_1_to_20_RPM,True,False,2.1687993913781502e-05,0.00023316299201680093,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,1.02,5,1672.1616985705166,candidate_outside_1_to_20_RPM,True,False,5.227868569510103e-05,0.00036900780025176175,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,1.02,10,2365.108857895886,candidate_outside_1_to_20_RPM,True,False,0.0001032269144239591,0.0005219253722616666,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,1.02,20,3344.8804020455414,candidate_outside_1_to_20_RPM,True,False,0.0002051097983977169,0.0007381385187324948,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,1.02,50,5288.769591970998,candidate_outside_1_to_20_RPM,True,False,0.000510747594742732,0.001167110354722268,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,1.02,100,7479.459646451341,candidate_outside_1_to_20_RPM,True,False,0.0010201403037192484,0.0016505454906473795,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.08,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.08,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.08,1,343.9938828650534,candidate_outside_1_to_20_RPM,True,True,1.405030400567309e-05,7.890808318613299e-05,outside_initial_1_to_20_RPM_screen
+tube,5,1.08,2,519.2253493959333,candidate_outside_1_to_20_RPM,True,False,2.5069104284014224e-05,0.00011910408615770635,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,5,1.08,5,833.8433067382838,candidate_outside_1_to_20_RPM,True,False,5.607929582412652e-05,0.00019127368331173616,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,5,1.08,10,1181.7660350560454,candidate_outside_1_to_20_RPM,True,False,0.00010716392801030153,0.0002710829966628526,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,1.08,20,1672.1616985705166,candidate_outside_1_to_20_RPM,True,False,0.00020911474278040412,0.00038357389763012074,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,1.08,50,2644.314356571542,candidate_outside_1_to_20_RPM,True,False,0.0005147932557443966,0.0006065740921924708,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,1.08,100,3739.704919977835,candidate_outside_1_to_20_RPM,True,False,0.0010241995336490463,0.0008578435885528954,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.2,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,5,1.2,2,288.8462958010424,candidate_outside_1_to_20_RPM,True,True,2.877008508989013e-05,7.12901306987053e-05,outside_initial_1_to_20_RPM_screen
+tube,5,1.2,5,519.2253493959337,candidate_outside_1_to_20_RPM,True,False,6.267276071003557e-05,0.00012814996611905125,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,5,1.2,10,744.6035587659533,candidate_outside_1_to_20_RPM,True,False,0.00011454575595338296,0.00018377554358429244,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,5,1.2,20,1056.5799002313543,candidate_outside_1_to_20_RPM,True,False,0.00021687993913781513,0.0002607743989661591,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,1.2,50,1672.1616985705177,candidate_outside_1_to_20_RPM,True,False,0.0005227868569510104,0.0004127060923868391,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,5,1.2,100,2365.108857895888,candidate_outside_1_to_20_RPM,True,False,0.001032269144239591,0.0005837323242400222,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,0.92,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,0.92,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,0.92,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,0.92,2,343.9938828650538,candidate_outside_1_to_20_RPM,True,False,0.00011240243204538467,0.0002836695648716682,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,10,0.92,5,584.4657655784631,candidate_outside_1_to_20_RPM,True,False,0.00024251475549882104,0.00048197121420635636,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,10,0.92,10,833.8433067382842,candidate_outside_1_to_20_RPM,True,False,0.00044863436659301197,0.0006876167855763684,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,10,0.92,20,1181.7660350560466,candidate_outside_1_to_20_RPM,True,False,0.0008573114240824123,0.0009745262158512685,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,0.92,50,1869.6532001674532,candidate_outside_1_to_20_RPM,True,False,0.002080547218044726,0.0015417823867538982,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,0.92,100,2644.3143565715436,candidate_outside_1_to_20_RPM,True,False,0.004118346045955171,0.0021805954706666055,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,0.98,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,0.98,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,0.98,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,0.98,0.5,343.9938828650534,candidate_outside_1_to_20_RPM,True,True,2.810060801134618e-05,0.0002956556028239919,outside_initial_1_to_20_RPM_screen
+tube,10,0.98,1,519.2253493959333,candidate_outside_1_to_20_RPM,True,True,5.013820856802845e-05,0.0004462634114263428,outside_initial_1_to_20_RPM_screen
+tube,10,0.98,2,744.6035587659528,candidate_outside_1_to_20_RPM,True,False,9.163660476270633e-05,0.000639971304717065,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,10,0.98,5,1181.7660350560454,candidate_outside_1_to_20_RPM,True,False,0.00021432785602060306,0.001015703379901321,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,0.98,10,1672.1616985705166,candidate_outside_1_to_20_RPM,True,False,0.00041822948556080825,0.0014371882746647563,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,0.98,20,2365.108857895886,candidate_outside_1_to_20_RPM,True,False,0.0008258153153916728,0.002032761976177017,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,0.98,50,3739.704919977835,candidate_outside_1_to_20_RPM,True,False,0.0020483990672980927,0.003214198762172874,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,0.98,100,5288.769591970998,candidate_outside_1_to_20_RPM,True,False,0.004085980757941856,0.004545587697339358,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+tube,10,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,10,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,10,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,10,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,10,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,10,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,10,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,10,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,10,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,10,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,10,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,10,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,10,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,10,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.02,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.02,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.02,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.02,0.5,343.9938828650534,candidate_outside_1_to_20_RPM,True,True,2.810060801134618e-05,0.000303646294792208,outside_initial_1_to_20_RPM_screen
+tube,10,1.02,1,519.2253493959333,candidate_outside_1_to_20_RPM,True,False,5.013820856802845e-05,0.00045832458470813583,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,10,1.02,2,744.6035587659528,candidate_outside_1_to_20_RPM,True,False,9.163660476270633e-05,0.0006572678264661749,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,10,1.02,5,1181.7660350560454,candidate_outside_1_to_20_RPM,True,False,0.00021432785602060306,0.001043154822601357,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,1.02,10,1672.1616985705166,candidate_outside_1_to_20_RPM,True,False,0.00041822948556080825,0.001476031201007047,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,1.02,20,2365.108857895886,candidate_outside_1_to_20_RPM,True,False,0.0008258153153916728,0.0020877014890466664,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,1.02,50,3739.704919977835,candidate_outside_1_to_20_RPM,True,False,0.0020483990672980927,0.003301068998988357,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,1.02,100,5288.769591970998,candidate_outside_1_to_20_RPM,True,False,0.004085980757941856,0.004668441418889072,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.08,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.08,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.08,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.08,2,343.9938828650534,candidate_outside_1_to_20_RPM,True,False,0.00011240243204538472,0.00031563233274453195,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,10,1.08,5,584.4657655784628,candidate_outside_1_to_20_RPM,True,False,0.0002425147554988212,0.0005362778298915792,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,10,1.08,10,833.8433067382838,candidate_outside_1_to_20_RPM,True,False,0.0004486343665930122,0.0007650947332469446,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,10,1.08,20,1181.7660350560454,candidate_outside_1_to_20_RPM,True,False,0.0008573114240824122,0.0010843319866514103,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,1.08,50,1869.653200167452,candidate_outside_1_to_20_RPM,True,False,0.0020805472180447262,0.0017155043458247589,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,1.08,100,2644.314356571542,candidate_outside_1_to_20_RPM,True,False,0.004118346045955173,0.002426296368769883,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.2,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.2,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,10,1.2,5,343.9938828650537,candidate_outside_1_to_20_RPM,True,False,0.0002810060801134617,0.0003396044086491802,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,10,1.2,10,519.2253493959337,candidate_outside_1_to_20_RPM,True,False,0.0005013820856802846,0.000512599864476205,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,10,1.2,20,744.6035587659533,candidate_outside_1_to_20_RPM,True,False,0.0009163660476270637,0.0007351021743371698,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,10,1.2,50,1181.7660350560461,candidate_outside_1_to_20_RPM,True,False,0.0021432785602060298,0.0011666863147515181,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,10,1.2,100,1672.1616985705177,candidate_outside_1_to_20_RPM,True,False,0.004182294855608083,0.0016508243695473564,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,20,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,0.92,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,0.92,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,0.92,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,0.92,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,0.92,5,397.65417623085176,candidate_outside_1_to_20_RPM,True,False,0.001084757079681904,0.0013116789891878273,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,20,0.92,10,584.4657655784631,candidate_outside_1_to_20_RPM,True,False,0.0019401180439905684,0.0019278848568254254,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,20,0.92,20,833.8433067382842,candidate_outside_1_to_20_RPM,True,False,0.0035890749327440958,0.0027504671423054738,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,20,0.92,50,1321.5932798067856,candidate_outside_1_to_20_RPM,True,False,0.008490400896868568,0.004359330898534385,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,20,0.92,100,1869.6532001674532,candidate_outside_1_to_20_RPM,True,False,0.016644377744357806,0.006167129547015593,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,20,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,0.98,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,0.98,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,0.98,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,0.98,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,0.98,1,343.9938828650534,candidate_outside_1_to_20_RPM,True,False,0.00022480486409076945,0.0011826224112959677,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,20,0.98,2,519.2253493959333,candidate_outside_1_to_20_RPM,True,False,0.0004011056685442276,0.001785053645705371,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,20,0.98,5,833.8433067382838,candidate_outside_1_to_20_RPM,True,False,0.0008972687331860244,0.002866684063811337,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,20,0.98,10,1181.7660350560454,candidate_outside_1_to_20_RPM,True,False,0.0017146228481648245,0.004062813519605284,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,20,0.98,20,1672.1616985705166,candidate_outside_1_to_20_RPM,True,False,0.003345835884486466,0.005748753098659025,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,20,0.98,50,2644.314356571542,candidate_outside_1_to_20_RPM,False,False,0.008236692091910346,0.009090933229821335,particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,20,0.98,100,3739.704919977835,candidate_outside_1_to_20_RPM,False,False,0.01638719253838474,0.012856795048691496,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,20,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+tube,20,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,20,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,20,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,20,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,20,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,20,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,20,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,20,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,20,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,20,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,20,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,20,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,20,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,20,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.02,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.02,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.02,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.02,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.02,1,343.9938828650534,candidate_outside_1_to_20_RPM,True,False,0.00022480486409076945,0.001214585179168832,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,20,1.02,2,519.2253493959333,candidate_outside_1_to_20_RPM,True,False,0.0004011056685442276,0.0018332983388325433,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,20,1.02,5,833.8433067382838,candidate_outside_1_to_20_RPM,True,False,0.0008972687331860244,0.0029441620114819137,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,20,1.02,10,1181.7660350560454,candidate_outside_1_to_20_RPM,True,False,0.0017146228481648245,0.004172619290405428,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,20,1.02,20,1672.1616985705166,candidate_outside_1_to_20_RPM,True,False,0.003345835884486466,0.005904124804028188,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,20,1.02,50,2644.314356571542,candidate_outside_1_to_20_RPM,False,False,0.008236692091910346,0.009336634127924615,particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,20,1.02,100,3739.704919977835,candidate_outside_1_to_20_RPM,False,False,0.01638719253838474,0.013204275995953429,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,20,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.08,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.08,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.08,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.08,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.08,5,397.6541762308515,candidate_outside_1_to_20_RPM,True,False,0.0010847570796819045,0.0014594738048709615,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,20,1.08,10,584.4657655784628,candidate_outside_1_to_20_RPM,True,False,0.0019401180439905697,0.002145111319566317,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,20,1.08,20,833.8433067382838,candidate_outside_1_to_20_RPM,True,False,0.0035890749327440975,0.0030603789329877785,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,20,1.08,50,1321.5932798067843,candidate_outside_1_to_20_RPM,True,False,0.008490400896868568,0.004850523112453748,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,20,1.08,100,1869.653200167452,candidate_outside_1_to_20_RPM,True,False,0.01664437774435781,0.0068620173832990355,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,20,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.2,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.2,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.2,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,20,1.2,10,343.9938828650537,candidate_outside_1_to_20_RPM,True,False,0.0022480486409076936,0.0013584176345967209,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,20,1.2,20,519.2253493959337,candidate_outside_1_to_20_RPM,True,False,0.0040110566854422765,0.00205039945790482,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,20,1.2,50,833.8433067382842,candidate_outside_1_to_20_RPM,True,False,0.008972687331860246,0.003292812775999511,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,20,1.2,100,1181.7660350560461,candidate_outside_1_to_20_RPM,True,False,0.017146228481648238,0.004666745259006073,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,50,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.92,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.92,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.92,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.92,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.92,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.92,10,343.9938828650537,candidate_outside_1_to_20_RPM,True,False,0.014050304005673085,0.007091739121791705,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,50,0.92,20,519.2253493959337,candidate_outside_1_to_20_RPM,False,False,0.025069104284014217,0.010704291287591339,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,50,0.92,50,833.8433067382842,candidate_outside_1_to_20_RPM,False,False,0.05607929582412652,0.01719041963940921,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,50,0.92,100,1181.7660350560461,candidate_outside_1_to_20_RPM,False,False,0.10716392801030145,0.024363155396281703,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,50,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.98,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.98,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.98,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.98,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.98,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,0.98,2,288.8462958010421,candidate_outside_1_to_20_RPM,True,False,0.002877008508989013,0.006206434907887278,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,50,0.98,5,519.2253493959333,candidate_outside_1_to_20_RPM,False,False,0.006267276071003556,0.01115658528565857,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,50,0.98,10,744.6035587659528,candidate_outside_1_to_20_RPM,False,False,0.01145457559533829,0.015999282617926623,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,50,0.98,20,1056.5799002313536,candidate_outside_1_to_20_RPM,False,False,0.021687993913781504,0.02270271238058325,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,50,0.98,50,1672.1616985705166,candidate_outside_1_to_20_RPM,False,False,0.052278685695101045,0.03592970686661891,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,50,0.98,100,2365.1088578958866,candidate_outside_1_to_20_RPM,False,False,0.10322691442395913,0.050819049404425436,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,50,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+tube,50,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,50,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,50,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,50,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,50,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,50,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,50,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,50,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,50,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,50,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,50,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,50,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,50,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,50,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.02,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.02,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.02,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.02,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.02,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.02,2,288.8462958010421,candidate_outside_1_to_20_RPM,True,False,0.002877008508989013,0.006374176391884232,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,50,1.02,5,519.2253493959333,candidate_outside_1_to_20_RPM,False,False,0.006267276071003556,0.011458114617703397,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,50,1.02,10,744.6035587659528,candidate_outside_1_to_20_RPM,False,False,0.01145457559533829,0.016431695661654373,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,50,1.02,20,1056.5799002313536,candidate_outside_1_to_20_RPM,False,False,0.021687993913781504,0.023316299201680095,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,50,1.02,50,1672.1616985705166,candidate_outside_1_to_20_RPM,False,False,0.052278685695101045,0.03690078002517618,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,50,1.02,100,2365.1088578958866,candidate_outside_1_to_20_RPM,False,False,0.10322691442395913,0.05219253722616667,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,50,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.08,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.08,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.08,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.08,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.08,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.08,10,343.9938828650534,candidate_outside_1_to_20_RPM,True,False,0.01405030400567309,0.0078908083186133,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,50,1.08,20,519.2253493959333,candidate_outside_1_to_20_RPM,False,False,0.025069104284014224,0.011910408615770637,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,50,1.08,50,833.8433067382838,candidate_outside_1_to_20_RPM,False,False,0.05607929582412654,0.019127368331173622,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,50,1.08,100,1181.7660350560457,candidate_outside_1_to_20_RPM,False,False,0.10716392801030154,0.02710829966628527,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,50,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.2,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.2,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.2,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.2,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,50,1.2,20,288.8462958010424,candidate_outside_1_to_20_RPM,True,False,0.028770085089890127,0.007129013069870529,r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,50,1.2,50,519.2253493959337,candidate_outside_1_to_20_RPM,False,False,0.06267276071003555,0.012814996611905122,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,50,1.2,100,744.6035587659533,candidate_outside_1_to_20_RPM,False,False,0.11454575595338296,0.018377554358429242,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,100,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.92,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.92,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.92,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.92,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.92,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.92,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.92,20,343.9938828650537,candidate_outside_1_to_20_RPM,False,False,0.11240243204538468,0.02836695648716682,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,100,0.92,50,584.4657655784631,candidate_outside_1_to_20_RPM,False,False,0.2425147554988211,0.04819712142063563,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,100,0.92,100,833.8433067382842,candidate_outside_1_to_20_RPM,False,False,0.44863436659301215,0.06876167855763685,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,100,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.98,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.98,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.98,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.98,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.98,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.98,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,0.98,5,343.9938828650534,candidate_outside_1_to_20_RPM,False,False,0.02810060801134618,0.029565560282399195,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,100,0.98,10,519.2253493959333,candidate_outside_1_to_20_RPM,False,False,0.05013820856802845,0.04462634114263428,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,100,0.98,20,744.6035587659528,candidate_outside_1_to_20_RPM,False,False,0.09163660476270633,0.06399713047170649,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,100,0.98,50,1181.7660350560457,candidate_outside_1_to_20_RPM,False,False,0.21432785602060309,0.10157033799013213,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,100,0.98,100,1672.1616985705166,candidate_outside_1_to_20_RPM,False,False,0.41822948556080836,0.14371882746647563,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,100,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+tube,100,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,100,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,100,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,100,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,100,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,100,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,100,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,100,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,100,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,100,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,100,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,100,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,100,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,100,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.02,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.02,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.02,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.02,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.02,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.02,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.02,5,343.9938828650534,candidate_outside_1_to_20_RPM,False,False,0.02810060801134618,0.0303646294792208,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,100,1.02,10,519.2253493959333,candidate_outside_1_to_20_RPM,False,False,0.05013820856802845,0.04583245847081359,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,100,1.02,20,744.6035587659528,candidate_outside_1_to_20_RPM,False,False,0.09163660476270633,0.0657267826466175,Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,100,1.02,50,1181.7660350560457,candidate_outside_1_to_20_RPM,False,False,0.21432785602060309,0.1043154822601357,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,100,1.02,100,1672.1616985705166,candidate_outside_1_to_20_RPM,False,False,0.41822948556080836,0.14760312010070473,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,100,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.08,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.08,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.08,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.08,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.08,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.08,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.08,20,343.9938828650534,candidate_outside_1_to_20_RPM,False,False,0.11240243204538472,0.0315632332744532,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,100,1.08,50,584.4657655784628,candidate_outside_1_to_20_RPM,False,False,0.2425147554988212,0.053627782989157935,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,100,1.08,100,833.8433067382838,candidate_outside_1_to_20_RPM,False,False,0.4486343665930123,0.07650947332469449,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,100,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.2,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.2,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.2,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.2,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.2,20,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,100,1.2,50,343.9938828650537,candidate_outside_1_to_20_RPM,False,False,0.28100608011346173,0.03396044086491802,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,100,1.2,100,519.2253493959337,candidate_outside_1_to_20_RPM,False,False,0.5013820856802844,0.05125998644762049,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,200,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.92,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.92,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.92,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.92,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.92,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.92,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.92,20,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.92,50,397.65417623085176,candidate_outside_1_to_20_RPM,False,False,1.0847570796819044,0.13116789891878275,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,200,0.92,100,584.4657655784631,candidate_outside_1_to_20_RPM,False,False,1.9401180439905688,0.19278848568254253,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,200,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.98,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.98,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.98,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.98,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.98,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.98,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.98,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,0.98,10,343.9938828650534,candidate_outside_1_to_20_RPM,False,False,0.22480486409076944,0.11826224112959678,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,200,0.98,20,519.2253493959333,candidate_outside_1_to_20_RPM,False,False,0.4011056685442276,0.17850536457053712,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,200,0.98,50,833.8433067382838,candidate_outside_1_to_20_RPM,False,False,0.8972687331860246,0.2866684063811337,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,200,0.98,100,1181.7660350560457,candidate_outside_1_to_20_RPM,False,False,1.7146228481648247,0.4062813519605285,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,200,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+tube,200,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,200,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,200,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,200,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,200,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,200,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,200,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,200,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,200,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,200,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,200,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,200,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,200,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,200,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.02,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.02,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.02,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.02,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.02,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.02,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.02,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.02,10,343.9938828650534,candidate_outside_1_to_20_RPM,False,False,0.22480486409076944,0.1214585179168832,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,200,1.02,20,519.2253493959333,candidate_outside_1_to_20_RPM,False,False,0.4011056685442276,0.18332983388325436,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,200,1.02,50,833.8433067382838,candidate_outside_1_to_20_RPM,False,False,0.8972687331860246,0.2944162011481914,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,200,1.02,100,1181.7660350560457,candidate_outside_1_to_20_RPM,False,False,1.7146228481648247,0.4172619290405428,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen; outside_saved_high_RPM_screen
+tube,200,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.08,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.08,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.08,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.08,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.08,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.08,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.08,20,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.08,50,397.6541762308515,candidate_outside_1_to_20_RPM,False,False,1.0847570796819046,0.14594738048709618,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,200,1.08,100,584.4657655784628,candidate_outside_1_to_20_RPM,False,False,1.9401180439905696,0.21451113195663174,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,200,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.2,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.2,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.2,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.2,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.2,20,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.2,50,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,200,1.2,100,343.9938828650537,candidate_outside_1_to_20_RPM,False,False,2.248048640907694,0.13584176345967208,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,500,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.92,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.92,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.92,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.92,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.92,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.92,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.92,20,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.92,50,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.92,100,343.9938828650537,candidate_outside_1_to_20_RPM,False,False,14.05030400567309,0.7091739121791705,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,500,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.98,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.98,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.98,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.98,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.98,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.98,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.98,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.98,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,0.98,20,288.8462958010421,candidate_outside_1_to_20_RPM,False,False,2.877008508989014,0.6206434907887279,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,500,0.98,50,519.2253493959332,candidate_outside_1_to_20_RPM,False,False,6.267276071003555,1.115658528565857,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,500,0.98,100,744.6035587659528,candidate_outside_1_to_20_RPM,False,False,11.454575595338296,1.5999282617926627,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,500,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+tube,500,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,500,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,500,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,500,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,500,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,500,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,500,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,500,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,500,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,500,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,500,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,500,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,500,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,500,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.02,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.02,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.02,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.02,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.02,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.02,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.02,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.02,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.02,20,288.8462958010421,candidate_outside_1_to_20_RPM,False,False,2.877008508989014,0.6374176391884233,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,500,1.02,50,519.2253493959332,candidate_outside_1_to_20_RPM,False,False,6.267276071003555,1.1458114617703397,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,500,1.02,100,744.6035587659528,candidate_outside_1_to_20_RPM,False,False,11.454575595338296,1.6431695661654375,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,500,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.08,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.08,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.08,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.08,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.08,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.08,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.08,20,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.08,50,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.08,100,343.99388286505337,candidate_outside_1_to_20_RPM,False,False,14.050304005673091,0.7890808318613299,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,500,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.2,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.2,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.2,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.2,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.2,20,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.2,50,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,500,1.2,100,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.92,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.92,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.92,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.92,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.92,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.92,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.92,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.92,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.92,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.92,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.92,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.92,20,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.92,50,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.92,100,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.98,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.98,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.98,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.98,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.98,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.98,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.98,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.98,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.98,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.98,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.98,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.98,20,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,0.98,50,343.99388286505337,candidate_outside_1_to_20_RPM,False,False,28.100608011346182,2.9565560282399193,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; radius/gap>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,1000,0.98,100,519.2253493959332,candidate_outside_1_to_20_RPM,False,False,50.13820856802844,4.462634114263428,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; radius/gap>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,1000,1.0,0,,zero_target_nonunique,False,False,,,zero_target_nonunique
+tube,1000,1.0,0.01,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,1000,1.0,0.05,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,1000,1.0,0.1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,1000,1.0,0.2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,1000,1.0,0.25,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,1000,1.0,0.5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,1000,1.0,1,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,1000,1.0,2,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,1000,1.0,5,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,1000,1.0,10,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,1000,1.0,20,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,1000,1.0,50,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,1000,1.0,100,,unreachable_density_matched_sphere,False,False,,,unreachable_density_matched_sphere
+tube,1000,1.02,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.02,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.02,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.02,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.02,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.02,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.02,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.02,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.02,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.02,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.02,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.02,20,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.02,50,343.99388286505337,candidate_outside_1_to_20_RPM,False,False,28.100608011346182,3.0364629479220797,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; radius/gap>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,1000,1.02,100,519.2253493959332,candidate_outside_1_to_20_RPM,False,False,50.13820856802844,4.583245847081359,Re_slip>0.1; Omega*tau_eff>0.01; particle_rotation_Re>0.1; d/R>0.01; radius/gap>0.1; r_changes_10pct_before_300s; outside_initial_1_to_20_RPM_screen
+tube,1000,1.08,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.08,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.08,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.08,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.08,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.08,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.08,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.08,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.08,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.08,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.08,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.08,20,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.08,50,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.08,100,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.2,0,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.2,0.01,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.2,0.05,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.2,0.1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.2,0.2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.2,0.25,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.2,0.5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.2,1,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.2,2,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.2,5,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.2,10,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.2,20,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.2,50,,below_gravity_floor,False,False,,,below_gravity_floor
+tube,1000,1.2,100,,below_gravity_floor,False,False,,,below_gravity_floor

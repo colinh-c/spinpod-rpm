@@ -1,0 +1,4 @@
+# Preserve archived file bytes so manifest digests agree across checkouts.
+* -text
+README.md text eol=lf
+.gitattributes text eol=lf

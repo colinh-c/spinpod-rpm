@@ -1,0 +1,117 @@
+{
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "name": "Default includes each integer RPM from 1 through 20",
+      "passed": true
+    },
+    {
+      "name": "Nondivisible interval includes exact upper endpoint",
+      "passed": true
+    },
+    {
+      "name": "Exactly 201 points accepted",
+      "passed": true
+    },
+    {
+      "name": "More than 201 points rejected",
+      "passed": true
+    },
+    {
+      "name": "Descending bounds rejected",
+      "passed": true
+    },
+    {
+      "name": "Zero and nonfinite physical inputs rejected",
+      "passed": true
+    },
+    {
+      "name": "Default surface stress minimum is 1 RPM",
+      "passed": true
+    },
+    {
+      "name": "Default cycle RMS at 20 RPM matches previous derivation",
+      "passed": true
+    },
+    {
+      "name": "Tiny RPM stress differences are not falsely exact ties",
+      "passed": true
+    },
+    {
+      "name": "Tiny stress variation is flagged within user tolerance",
+      "passed": true
+    },
+    {
+      "name": "Zero stress target remains explicitly below range",
+      "passed": true
+    },
+    {
+      "name": "Out-of-range target returns closest allowed RPM",
+      "passed": true
+    },
+    {
+      "name": "Huge target still selects the metric-maximum endpoint",
+      "passed": true
+    },
+    {
+      "name": "Midpoint target preserves two numerical closest ties",
+      "passed": true
+    },
+    {
+      "name": "Surface traction independent of viscosity in terminal model",
+      "passed": true
+    },
+    {
+      "name": "Surface traction scales linearly with particle diameter",
+      "passed": true
+    },
+    {
+      "name": "Brownian RMS scales as inverse square root of diameter",
+      "passed": true
+    },
+    {
+      "name": "Neutral all-RPM exact tie: particle_surface_rms_mPa",
+      "passed": true
+    },
+    {
+      "name": "Neutral all-RPM exact tie: deterministic_drift_bound_um",
+      "passed": true
+    },
+    {
+      "name": "Neutral still has nonzero Brownian motion",
+      "passed": true
+    },
+    {
+      "name": "Zero RPM gravity displacement has no singularity",
+      "passed": true
+    },
+    {
+      "name": "Default drift objective has interior sampled optimum",
+      "passed": true
+    },
+    {
+      "name": "No admissible candidate does not silently use formal optimum",
+      "passed": true
+    },
+    {
+      "name": "Geometric acceleration survives particle-model failure",
+      "passed": true
+    },
+    {
+      "name": "Shortened final RPM interval cannot lose the upper-bound closest target",
+      "passed": true
+    },
+    {
+      "name": "Conservative drift bound contains sampled exact trajectories",
+      "passed": true,
+      "time_phase_samples": 54432,
+      "maximum_actual_over_bound": 1.000000000076191
+    },
+    {
+      "name": "Equal light/heavy density contrast gives equal local surface stress",
+      "passed": true
+    }
+  ],
+  "fixture_count": 19,
+  "scope": "Algebra, deterministic bounds, bounded selection, input boundaries and model gates. No experimental, native CFD or biological validation."
+}

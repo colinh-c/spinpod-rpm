@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "checked_at_utc": "2026-11-25T09:58:27.925Z",
+  "scope": "Artifact-tool spreadsheet recalculation and independent Python optimizer reference fixtures. Synthetic PIV rows are QA-only and restored. No native Excel, experimental or biological validation.",
+  "passed": true,
+  "passed_count": 44,
+  "check_count": 44,
+  "fixtures_compared": 19,
+  "restoration_passed": true,
+  "checks": [
+    {
+      "name": "Reference fixture: default_zero_stress",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: default_target_0p25_mPa",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: default_drift",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: default_drift_target_0p5_um",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: default_centrifugal_target_0p001g",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: neutral_zero_stress",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: neutral_nonzero_stress",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: neutral_drift",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: include_zero_RPM",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: include_zero_RPM_drift",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: tube_drift",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: 20um_heavy_drift",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: 100um_heavy_stress",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: 100um_heavy_drift",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: 1000um_no_admissible_drift",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: 1000um_geometric_forcing",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: nondivisible_grid",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: viscosity_doubled_drift",
+      "passed": true
+    },
+    {
+      "name": "Reference fixture: light_drift",
+      "passed": true
+    },
+    {
+      "name": "Measured objective without observations has no answer",
+      "passed": true
+    },
+    {
+      "name": "Synthetic measured series drives both RPM answers and uncertainty",
+      "passed": true
+    },
+    {
+      "name": "Missing measurement uncertainty remains incomplete",
+      "passed": true
+    },
+    {
+      "name": "One missing uncertainty does not hide remaining usable observations",
+      "passed": true
+    },
+    {
+      "name": "Duplicate measured RPMs cannot enter a series",
+      "passed": true
+    },
+    {
+      "name": "A mixed-plane series is rejected",
+      "passed": true
+    },
+    {
+      "name": "A profile-version mismatch cannot supply a measured answer",
+      "passed": true
+    },
+    {
+      "name": "Measured selection obeys entered RPM limits",
+      "passed": true
+    },
+    {
+      "name": "Duplicate material ID remains an invalid selected profile",
+      "passed": true
+    },
+    {
+      "name": "Duplicate profile name cannot select an arbitrary row",
+      "passed": true
+    },
+    {
+      "name": "Unknown material name has no answer",
+      "passed": true
+    },
+    {
+      "name": "Nonnumeric target is visibly invalid",
+      "passed": true
+    },
+    {
+      "name": "Nonnumeric material viscosity is visibly invalid without formula errors",
+      "passed": true
+    },
+    {
+      "name": "Blank selected vessel radius remains invalid",
+      "passed": true
+    },
+    {
+      "name": "Exactly 201 analytical rates are supported",
+      "passed": true
+    },
+    {
+      "name": "Oversized analytical grid is rejected instead of truncated",
+      "passed": true
+    },
+    {
+      "name": "A user centrifugal cap can leave no eligible RPM",
+      "passed": true
+    },
+    {
+      "name": "Centrifugal cap changes the closest feasible target RPM",
+      "passed": true
+    },
+    {
+      "name": "Huge target still selects the metric maximum",
+      "passed": true
+    },
+    {
+      "name": "Active motility is not silently treated as a passive sphere",
+      "passed": true
+    },
+    {
+      "name": "Geometric centrifugal forcing remains available for active specimens",
+      "passed": true
+    },
+    {
+      "name": "Non-Newtonian profile cannot produce passive Newtonian stress recommendations",
+      "passed": true
+    },
+    {
+      "name": "Non-Newtonian profile cannot convert measured strain with a Newtonian viscosity",
+      "passed": true
+    },
+    {
+      "name": "Geometric centrifugal forcing remains available for non-Newtonian fluid",
+      "passed": true
+    },
+    {
+      "name": "Restore all profile, vessel, decision and measured source inputs",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "phase_and_surface_quadrature_max_abs_error_Pa": 7.549516567451064e-15,
+  "inverse_roundtrip_max_RPM_error": 1.9503486390348712e-06,
+  "all_forward_sequences_nondecreasing": true,
+  "neutral_nonzero_target_rejected": true,
+  "neutral_zero_target_nonunique": true,
+  "below_gravity_floor_rejected": true,
+  "lab_RK4_vs_exact_rotating_frame_error_um": 1.679422153576976e-05,
+  "deterministic_transition_semigroup_error_m": 1.7482234731686756e-18,
+  "Brownian_MSD_3d_test": {
+    "N": 100000,
+    "seed": 2026112201,
+    "observed_um2": 387.00352079881424,
+    "expected_um2": 386.49560809946536,
+    "standard_error_um2": 0.9952001982324196,
+    "z_score": 0.51036233739801
+  },
+  "pass": true,
+  "scope": "Algebra, quadrature, inverse and ideal-carrier propagator implementation; no experimental/native CFD validation. Wall first-hit has finite temporal monitoring."
+}

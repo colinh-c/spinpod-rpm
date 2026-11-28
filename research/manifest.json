@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "source_root": "spinpod-cfd",
+  "files": {
+    "biologist-tool/optimizer/METHOD.txt": {
+      "source": "lookup-study-20261122/biologist-tool/optimizer/METHOD.txt",
+      "bytes": 6726,
+      "sha256": "05bc8dee530ed27b109472f1dcf22d784d950637424bc05063d3137131049935"
+    },
+    "biologist-tool/optimizer/bounded_optimizer.py": {
+      "source": "lookup-study-20261122/biologist-tool/optimizer/bounded_optimizer.py",
+      "bytes": 14346,
+      "sha256": "ca3562183364d496a8c9662f902c3a30c525f01705a4fe565369fbf3638addf7"
+    },
+    "biologist-tool/optimizer/excel_fixtures.json": {
+      "source": "lookup-study-20261122/biologist-tool/optimizer/excel_fixtures.json",
+      "bytes": 764790,
+      "sha256": "d7b8119096893e97a34a428dacde1bbfb5861dc6e23f1ca9dad62a5f9e175237"
+    },
+    "biologist-tool/optimizer/optimizer_spec.json": {
+      "source": "lookup-study-20261122/biologist-tool/optimizer/optimizer_spec.json",
+      "bytes": 6386,
+      "sha256": "03fcab76d54710fb3cdc46472664a04a2440e47d9a37f32144568b8cec605c60"
+    },
+    "biologist-tool/optimizer/verification.json": {
+      "source": "lookup-study-20261122/biologist-tool/optimizer/verification.json",
+      "bytes": 3190,
+      "sha256": "1f24a08de8bea31c5e96d1cfdb0130564d45edc8dad27bf4662fa03479cd255b"
+    },
+    "biologist-tool/optimizer/verify_optimizer.py": {
+      "source": "lookup-study-20261122/biologist-tool/optimizer/verify_optimizer.py",
+      "bytes": 9780,
+      "sha256": "be5f7d916d999de9c825473667d34c3bf2ec4f82300eb2b74a55688c6c31be43"
+    },
+    "biologist-tool/profiles/geometry_profiles.json": {
+      "source": "lookup-study-20261122/biologist-tool/profiles/geometry_profiles.json",
+      "bytes": 2175,
+      "sha256": "d735df04db6c9ea41bf7c8989aa74bab28c1ab6754ea3e387cf7cc673b1c819c"
+    },
+    "biologist-tool/profiles/workbook_profiles.json": {
+      "source": "lookup-study-20261122/biologist-tool/profiles/workbook_profiles.json",
+      "bytes": 3157,
+      "sha256": "db26a5be8b6b774d68d965b868f4015528b75cf65be44e1df872e7fb5b28b0c3"
+    },
+    "checks/drift-ranking.csv": {
+      "source": "workbook-checks-20261125/drift-ranking.csv",
+      "bytes": 19525,
+      "sha256": "9b8b0622c867592b06079b9d2c4932e14fd22afe8a225f21188a4f476347897c"
+    },
+    "fluent/particle-sphere/native-sphere-summary.csv": {
+      "source": "verification-20261125/particle-sphere/native-sphere-summary.csv",
+      "bytes": 1108,
+      "sha256": "b3342649de0db385087ce4044e6c891a9caf85ffe8888688d9b7dea7b6d33ad4"
+    },
+    "fluent/tube-20rpm/late_timestep_comparison.csv": {
+      "source": "lookup-study-20261122/verification-20261125/carrier/meridian_20_verified/late_timestep_comparison.csv",
+      "bytes": 619,
+      "sha256": "c62d05a6bcf074c322c2d94facbdc3824a73efb47c2d6086bd502e3835a8f44c"
+    },
+    "fluent/tube-20rpm/native-strain-check.csv": {
+      "source": "lookup-study-20261122/verification-20261125/carrier/meridian_20_verified/native-strain-exports/native-strain-check.csv",
+      "bytes": 712,
+      "sha256": "d4a3440f8c3d9516b37eb587fc1469075ee10a1fe1441daa99110ea5235f5e1b"
+    },
+    "fluent/tube-20rpm/run_summary.json": {
+      "source": "lookup-study-20261122/verification-20261125/carrier/meridian_20_verified/run_summary.json",
+      "bytes": 3436,
+      "sha256": "03a61a21004d6a89d017a6edcc8b1052613b89a9db775464cac1a9ab98aefcc0"
+    },
+    "fluent/tube-20rpm/sampled_fields.csv": {
+      "source": "lookup-study-20261122/verification-20261125/carrier/meridian_20_verified/sampled_fields.csv",
+      "bytes": 6351,
+      "sha256": "bfb328144cd4fefa05288692666895ac9f2286ac7718a6aeb7954421dcd4e9a9"
+    },
+    "fluent/tube-startup/endpoint_comparison.csv": {
+      "source": "lookup-study-20261122/verification-20261125/carrier/tube_endpoints_native/endpoint_comparison.csv",
+      "bytes": 1457,
+      "sha256": "f79613c3e29db4a0b669027150e081f1c691ac84d54420e16341c87cbd6cb196",
+      "source_sha256": "8b1540aaecd4e6125ac0f91c52b7a46a0c5de5efb817d1d4bae0419f61ae6e27",
+      "transformation": "source column uses project-relative paths. CSV serialized with LF line endings."
+    },
+    "particle_model/MODEL_AND_EXCEL_FORMULAS.txt": {
+      "source": "lookup-study-20261122/particle_model/MODEL_AND_EXCEL_FORMULAS.txt",
+      "bytes": 12477,
+      "sha256": "0edbc181c1550284f3a9de398d7e1d64ee0a7c497905d010f0fa0d170ec92b43"
+    },
+    "particle_model/inverse_grid.csv": {
+      "source": "lookup-study-20261122/particle_model/inverse_grid.csv",
+      "bytes": 176996,
+      "sha256": "428412044f8e1bafed21453cfa809e0356ec65a959453a27f9440df593d796f3"
+    },
+    "particle_model/model_manifest.json": {
+      "source": "lookup-study-20261122/particle_model/model_manifest.json",
+      "bytes": 3012,
+      "sha256": "dd739c86473952e2fa3d347f8121e59ce43607f6f98cbf159383675bd7c4e480"
+    },
+    "particle_model/particle_lookup.py": {
+      "source": "lookup-study-20261122/particle_model/particle_lookup.py",
+      "bytes": 20327,
+      "sha256": "0059576f25012e1abc04bc238f95bbc15f7929ff88ff907b7639ec5650f14ad5"
+    },
+    "particle_model/particle_lookup_sweep.csv": {
+      "source": "lookup-study-20261122/particle_model/particle_lookup_sweep.csv",
+      "bytes": 1574777,
+      "sha256": "06402e7c39267b7c23ad5416b04e5f258f6cd1f0ce5cda9eb1b0ebd065c7b8ea"
+    },
+    "particle_model/verification.json": {
+      "source": "lookup-study-20261122/particle_model/verification.json",
+      "bytes": 890,
+      "sha256": "ddb801e559dc7412f59c731f8e59df5ead4e3e59a50de8f90bdbf155f0789723"
+    },
+    "workbook/Spinpod_Particle_Shear_Lookup.xlsx": {
+      "source": "lookup-study-20261122/outputs/spinpod-lookup-20261122/Spinpod_Particle_Shear_Lookup.xlsx",
+      "bytes": 628877,
+      "sha256": "ee83fce6519a9d6ac7018300be9e73923a7734a6101adc2bbc6ec7b6e4a00765"
+    },
+    "workbook/decision-layer-qa.json": {
+      "source": "lookup-study-20261122/workbook/decision-layer-qa.json",
+      "bytes": 4813,
+      "sha256": "6df403d1e63558483571898610ac2852fc6fa54968a1d0a0c34c28b811dca84b"
+    }
+  }
+}

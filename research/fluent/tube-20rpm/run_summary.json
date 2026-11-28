@@ -1,0 +1,89 @@
+{
+  "case": "30 mm ID x 100 mm full tube, 20 RPM, 0.25 s ramp, 2-D axisymmetric with swirl",
+  "quads": 2880,
+  "radius_m": 0.015,
+  "length_m": 0.1,
+  "native_version": "Fluent 2026 R1",
+  "time_s": 300,
+  "total_physical_steps": 765,
+  "accepted_under_declared_criteria": false,
+  "accepted_steps": 655,
+  "first_unmet_declared_target_s": 245.5,
+  "last_contiguously_passing_main_step_s": 245.0,
+  "acceptance_stages": [
+    {
+      "start_s": 0,
+      "end_s": 180,
+      "per_equation_thresholds": {
+        "continuity": 1e-07,
+        "x_velocity": 1e-07,
+        "y_velocity": 1e-07,
+        "z_velocity": 1e-07
+      },
+      "steps": 525,
+      "passed_steps": 525,
+      "all_step_targets_pass": true,
+      "maximum_final_residual": 9.993e-08
+    },
+    {
+      "start_s": 180,
+      "end_s": 300,
+      "per_equation_thresholds": {
+        "continuity": 1e-07,
+        "x_velocity": 1e-05,
+        "y_velocity": 1e-05,
+        "z_velocity": 1e-07
+      },
+      "steps": 240,
+      "passed_steps": 130,
+      "all_step_targets_pass": false,
+      "worst_per_equation": {
+        "continuity": 3.7103e-08,
+        "x_velocity": 0.00039939,
+        "y_velocity": 0.0020861,
+        "z_velocity": 4.7334e-15
+      },
+      "also_met_original_1e_7": 0
+    }
+  ],
+  "worst_residual_in_strict_stage": 9.993e-08,
+  "rejected_coarse_steps": "dt = 2 s and dt = 1 s after 60 s; see late_timestep_comparison.csv",
+  "late_field_criteria": {
+    "maximum_rim_normalized_departure": 1e-06,
+    "maximum_reconstructed_stress_mPa": 0.0001,
+    "matched_200s_maximum_vector_field_rms_difference_fraction_of_rim": 1e-07,
+    "matched_200s_maximum_native_stress_difference_mPa": 1e-06
+  },
+  "late_checkpoint_field_checks_pass": true,
+  "matched_200s_check": {
+    "time_s": 200,
+    "from_s": 180,
+    "rms_full_vector_difference_fraction_of_rim": 4.006045734026066e-11,
+    "native_stress_difference_mPa": 1.6979112309656232e-12,
+    "paired_field_targets_pass": true
+  },
+  "final_sample": {
+    "rpm": 20.0,
+    "time_s": 300.0,
+    "angular_momentum_fraction": 0.9999999999997352,
+    "u_departure_fraction_final_rim": 2.542358678245378e-13,
+    "secondary_rms_m_s": 5.41129294928878e-16,
+    "native_volume_rms_ambient_mPa": 1.7299735857937818e-05,
+    "native_extra_radius_weighted_rms_ambient_mPa": 2.1072669129601158e-05,
+    "reconstructed_cylindrical_volume_rms_ambient_mPa": 2.4637453563213607e-12,
+    "reconstructed_meridian_area_rms_ambient_mPa": 2.205251038851008e-12,
+    "reconstructed_extra_radius_weighted_rms_ambient_mPa": 2.519872669776703e-12,
+    "acceptance_interval": "meridional_momenta_1e-5_other_equations_1e-7",
+    "block_equation_targets_pass": false,
+    "evidence_status": "diagnostic",
+    "all_prior_main_blocks_pass_declared_checks": false
+  },
+  "final_full_velocity_rms_error_m_s": 7.987055346365936e-15,
+  "snapshot_bracket_first_below_1pct_s": [
+    40.0,
+    50.0
+  ],
+  "solver_settings": "PISO t<=1 s, then Coupled. Pressure second order through t=1 s, body-force-weighted after restart.",
+  "reported_quantities": "volume RMS of ambient strain stress; velocity RMS departure normalized to final rim speed",
+  "restrictions": "One axisymmetric mesh and time schedule. Actual asymmetries, hardware and particles absent. A residual fluid stress at late times is a numerical result, pending mesh/time controls."
+}

@@ -1,0 +1,106 @@
+{
+  "prepared_date": "2026-11-22",
+  "model": "Isolated passive sphere in ideal already-spun-up rigid carrier; terminal deterministic slip and free-space Brownian diffusion",
+  "metric": "Tangential traction RMS over sphere area and uniform rotation phase at fixed r0=0.8R",
+  "not_metric": "Not ambient strain, wall shear, max stress, swimmer traction, or sustained trajectory-averaged actual CFD stress",
+  "fluid": {
+    "density_kg_m3": 998.2,
+    "viscosity_Pa_s": 0.001,
+    "temperature_K": 293.15,
+    "gravity_m_s2": 9.81
+  },
+  "geometry": {
+    "disk": {
+      "radius_m": 0.01,
+      "depth_m": 0.01
+    },
+    "tube": {
+      "radius_m": 0.015,
+      "depth_m": 0.1
+    }
+  },
+  "horizontal_axis": "z; lab gravity -y",
+  "particle_diameters_um": [
+    2,
+    5,
+    10,
+    20,
+    50,
+    100,
+    200,
+    500,
+    1000
+  ],
+  "density_ratios": [
+    0.92,
+    0.98,
+    1.0,
+    1.02,
+    1.08,
+    1.2
+  ],
+  "rpms": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    30,
+    50,
+    100,
+    200,
+    500,
+    1000
+  ],
+  "lookup_rows": 2808,
+  "inverse_rows": 1512,
+  "baseline_native_reference": "dual-geometry-300s-20261118; only 10 RPM native anchors, no new CFD solves here",
+  "sources": [
+    {
+      "title": "Mortensen: Creeping flow past a sphere",
+      "url": "https://mikaem.github.io/MEK4300/content/chapter3/stokes.html#creeping-flow-past-a-sphere",
+      "use": "Local Stokes velocity field and tangential traction; sphere-area integration is derived here."
+    },
+    {
+      "title": "IUPAC: Stokes-Einstein equation",
+      "url": "https://goldbook.iupac.org/terms/view/12260",
+      "use": "Free-space translational thermal diffusivity."
+    },
+    {
+      "title": "Maxey and Riley (1983), equation of motion for a small rigid sphere",
+      "url": "https://doi.org/10.1063/1.864230",
+      "use": "Force-balance context; terminal-slip model neglects history and higher-order inertia."
+    },
+    {
+      "title": "Feng and Michaelides (2023): Governing equations for an isolated spherical particle",
+      "url": "https://www.cambridge.org/core/books/abs/fluid-dynamics-of-particles-drops-and-bubbles/governing-equations-for-an-isolated-spherical-particle/F022B298596945EE9B9386BF4CAAD037",
+      "use": "Added-mass, fluid-stress and history forces are distinct and not all retained in the terminal approximation."
+    }
+  ],
+  "validity_policy": {
+    "slip_Re_max": 0.1,
+    "Omega_tau_eff_max": 0.01,
+    "particle_rotation_Re_max": 0.1,
+    "d_over_R_max": 0.01,
+    "d_over_depth_max": 0.01,
+    "radius_over_gap_max": 0.1,
+    "fixed_radius_relative_change_limit": 0.1,
+    "note": "Conservative user-facing screen policy, not certified error bounds. Passing does not establish physical validation."
+  },
+  "native_CFD_or_experimental_validation": false
+}

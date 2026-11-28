@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f9f8">
+  <title>SpinPod RPM</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="model.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="mast-inner">
+      <div class="brand"><span class="mark" aria-hidden="true"></span>SpinPod RPM</div>
+      <a class="guide" href="SpinPod_RPM_Guide.pdf" target="_blank" rel="noopener">Guide <span class="doc-icon" aria-hidden="true"></span></a>
+    </div>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>Choose a rotation rate.</h1>
+      <p>Find the RPM that minimizes a quantity or comes closest to your target after spin-up.</p>
+    </div>
+    <div class="workspace">
+      <form id="setup" class="panel setup" novalidate>
+        <h2>Experiment</h2>
+        <label for="material">Material</label>
+        <div class="select-wrap"><select id="material"></select></div>
+        <p class="hint" id="material-hint"></p>
+        <fieldset id="custom" hidden><legend>Material properties</legend><div class="pair">
+          <div><label for="diameter">Diameter (µm)</label><input id="diameter" type="number" step="any" value="2"></div>
+          <div><label for="density">Particle density (kg/m³)</label><input id="density" type="number" step="any" value="1078.056"></div>
+          <div><label for="fluid-density">Fluid density (kg/m³)</label><input id="fluid-density" type="number" step="any" value="998.2"></div>
+          <div><label for="viscosity">Viscosity (Pa·s)</label><input id="viscosity" type="number" step="any" value="0.001"></div>
+          <div><label for="temperature">Temperature (K)</label><input id="temperature" type="number" step="any" value="293.15"></div>
+        </div></fieldset>
+        <label for="vessel">Vessel</label>
+        <div class="select-wrap"><select id="vessel"></select></div>
+        <hr>
+        <label for="metric">Optimize for</label>
+        <div class="select-wrap"><select id="metric"></select></div>
+        <p class="hint" id="metric-hint"></p>
+        <label for="target">Target</label>
+        <div class="with-unit"><input id="target" type="number" value="0.25" step="any" aria-describedby="target-unit"><span id="target-unit">mPa</span></div>
+        <details id="settings"><summary>Run settings</summary>
+          <div class="settings-body">
+            <div class="pair">
+              <div><label for="rpm-min">Minimum RPM</label><input id="rpm-min" type="number" step="any" value="1"></div>
+              <div><label for="rpm-max">Maximum RPM</label><input id="rpm-max" type="number" step="any" value="20"></div>
+              <div><label for="rpm-step">RPM step</label><input id="rpm-step" type="number" step="any" value="1"></div>
+              <div><label for="duration">Duration (s)</label><input id="duration" type="number" step="any" value="300"></div>
+              <div><label for="radius">Radius fraction (r/R)</label><input id="radius" type="number" step="any" value="0.8"></div>
+              <div><label for="tolerance">Tolerance (<span id="tolerance-unit">mPa</span>)</label><input id="tolerance" type="number" step="any" value="0.001"></div>
+            </div>
+            <label for="max-g">Acceleration limit (g, optional)</label><input id="max-g" type="number" step="any">
+          </div>
+        </details>
+      </form>
+      <section class="results" aria-labelledby="result-heading">
+        <div class="section-head"><h2 id="result-heading">RPM estimates</h2><span id="search-note"></span></div>
+        <div id="error" role="status" hidden></div>
+        <div id="calculated">
+          <div class="answers" aria-live="polite" aria-atomic="true">
+            <div class="answer"><h3>Minimum</h3><p class="rpm"><strong id="min-rpm">—</strong> <span>RPM</span></p><p class="result-val" id="min-value"></p></div>
+            <div class="answer"><h3>Closest to target</h3><p class="rpm"><strong id="closest-rpm">—</strong> <span>RPM</span></p><p class="result-val" id="closest-value"></p></div>
+          </div>
+          <p id="meaning" class="meaning"></p>
+          <section class="panel plot-panel" aria-labelledby="plot-heading">
+            <div class="plot-head"><h3 id="plot-heading">Stress by rotation rate</h3><div class="legend"><span class="series-key">Prediction</span><span id="target-key" class="target-key">Target</span></div></div>
+            <div class="chart-box"><canvas id="plot" tabindex="0" aria-label="Predicted values by RPM. Use the arrow keys to inspect sampled values. The data are also available in the sampled values table."></canvas></div>
+            <div class="chart-foot"><span>Rotation rate (RPM)</span><output id="inspector"></output></div>
+            <details class="values"><summary>Sampled values</summary><p class="range" id="attainable"></p><div class="table-scroll"><table><thead><tr><th>RPM</th><th id="value-head">Stress (mPa)</th><th>Eligibility</th></tr></thead><tbody id="value-rows"></tbody></table></div></details>
+          </section>
+        </div>
+        <details class="about">
+          <summary>How the estimate works</summary>
+          <p>The calculator tests each speed in your range for a fully filled horizontal vessel rotating steadily. Stress is the root-mean-square tangential pull per unit area from liquid slipping past a passive sphere, averaged over its surface and a rotation. Drift bounds the greatest displacement from the starting position in the rotating pod. Acceleration is evaluated at your chosen radius.</p>
+          <p>Gravity still acts during rotation. Brownian motion, swimming and startup deformation add other effects. Material profiles are provisional. Comparing the predictions with real particle tracks and fluid measurements is the next check.</p>
+          <p id="brownian"></p>
+          <p><a href="SpinPod_RPM_Data.zip" download>Download the workbook, model and verification data (ZIP)</a></p>
+        </details>
+      </section>
+    </div>
+    <noscript>Enable JavaScript to calculate the RPM estimates. The PDF guide is available above.</noscript>
+  </main>
+</body>
+</html>

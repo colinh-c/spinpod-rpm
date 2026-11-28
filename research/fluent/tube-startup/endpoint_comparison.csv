@@ -1,0 +1,7 @@
+rpm,physical_time_s,u_departure_fraction_final_rim,angular_momentum_fraction,mean_ambient_mPa,rms_ambient_mPa,rms_ambient_mPa_per_RPM,audited_residual_pass,source_type,source
+1,0.25,0.6525758453129866,0.09885319956152708,0.2165139106677231,0.6548439342156911,0.6548439342156911,True,new water-only Fluent,lookup-study-20261122/verification-20261125/carrier/tube_endpoints_native/rpm-001/history.out
+1,0.5,0.6113714591155178,0.1806851494350746,0.20437560116718442,0.4469576016911257,0.4469576016911257,True,new water-only Fluent,lookup-study-20261122/verification-20261125/carrier/tube_endpoints_native/rpm-001/history.out
+10,0.25,0.6525778958490901,0.0988477838627633,2.165585605352501,6.549320679839218,0.6549320679839218,True,archived fluid + DPM,dual-geometry-300s-20261118/tube-30x100mm/rpm-010/spinup-history.out
+10,0.5,0.6113534536231268,0.1807105310015866,2.046424290990775,4.472308226663399,0.4472308226663399,True,archived fluid + DPM,dual-geometry-300s-20261118/tube-30x100mm/rpm-010/spinup-history.out
+20,0.25,0.6525827650818156,0.09883530202666697,4.333387792207402,13.10328098975178,0.655164049487589,True,new water-only Fluent,lookup-study-20261122/verification-20261125/carrier/tube_endpoints_native/rpm-020/history.out
+20,0.5,0.6113222760457934,0.1807552635167003,4.102926144870195,8.960450308144424,0.44802251540722116,True,new water-only Fluent,lookup-study-20261122/verification-20261125/carrier/tube_endpoints_native/rpm-020/history.out

@@ -1,0 +1,7 @@
+time_s,step_size_s,native_ambient_rms_mPa,step_audit,largest_final_residual,source
+62,2.0,0.5723374412969927,rejected,5141.2,meridian_20_verified\rpm-20\history.out
+64,2.0,0.6961989782063577,rejected,5335.6,meridian_20_verified\rpm-20\history.out
+62,1.0,0.0790417682234627,rejected,507.19,meridian_20_verified\rpm-20\history-after-60.out
+64,1.0,0.041868794298167714,rejected,594.72,meridian_20_verified\rpm-20\history-after-60.out
+62,0.5,0.0178146626557968,accepted,9.8295e-08,meridian_20_late_control\rpm-20\history.out
+64,0.5,0.01472815332040122,accepted,8.2061e-08,meridian_20_late_control\rpm-20\history.out
